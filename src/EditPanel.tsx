@@ -152,7 +152,7 @@ export default function EditPanel({ entry, sense, snapshot, onSnapshot, onDone }
 
       {failed && (
         <Notice tone="error" icon={TriangleAlert}>
-          Saved on this device only. It will not reach the server until you are back online.
+          Saved on this device only. It will reach the server when you're back online.
         </Notice>
       )}
 

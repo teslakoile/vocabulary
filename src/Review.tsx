@@ -153,7 +153,7 @@ export default function Review({ queue, snapshot, onSnapshot }: Props) {
     return (
       <Shell className="justify-center">
         <Empty icon={ScrollText}>
-          Nothing to practise yet. Words appear here once they have been through generation.
+          Nothing to practise yet. Words appear here once they are ready.
         </Empty>
       </Shell>
     );
