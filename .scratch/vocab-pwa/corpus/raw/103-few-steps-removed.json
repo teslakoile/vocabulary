@@ -1,0 +1,56 @@
+{
+  "id": "e_1a605f8b-b346-45e9-a029-f6682662ba0c",
+  "headword": "(few) steps removed",
+  "senses": [
+    {
+      "term": "a few steps removed",
+      "accepted": [
+        "few steps removed",
+        "steps removed",
+        "several steps removed",
+        "one step removed"
+      ],
+      "gloss": "not directly connected",
+      "gloss_distractors": [
+        "closely tied together",
+        "nearly ready to finish",
+        "short of detail"
+      ],
+      "definition": "Not directly connected to something, with several people or stages in between.",
+      "caution": "Say who or what sits in between if you can. About a leader, it can suggest they are out of touch.",
+      "example": "I'm a few steps removed from the pricing decision, so ask Dana what was agreed.",
+      "cues": [
+        {
+          "text": "You heard about a complaint from a manager, who heard it from sales. Use the phrase that counts the stages between you and the source.",
+          "setting": "work"
+        },
+        {
+          "text": "A director sets targets for teams three layers down and never meets them. Use the phrase that counts how far they are from the work.",
+          "setting": "work"
+        },
+        {
+          "text": "A friend calls someone family, but the link runs through two marriages. Use the phrase that counts the stages in that link.",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "Made much simpler than before, because several stages have been cut out of the whole process.",
+        "Almost complete, with only a handful of small tasks left to do before anyone can start using it.",
+        "Copied closely from other work.",
+        "Planned far in advance.",
+        "Moved down to a lower rank."
+      ],
+      "word_distractors": [
+        "myopic",
+        "asymmetric",
+        "advocate for",
+        "dual-write problem",
+        "reaper"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

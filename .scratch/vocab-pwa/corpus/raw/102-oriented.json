@@ -19,15 +19,15 @@
       "example": "We are a customer-oriented team, so every release starts from a support ticket.",
       "cues": [
         {
-          "text": "In a performance review your manager says you catch small errors others miss. She calls you detail-___, using the word that also describes a map turned to face north.",
+          "text": "Your manager praises how you catch small errors and calls you detail-___. The same word describes a map turned to face north.",
           "setting": "work"
         },
         {
-          "text": "A job posting asks for a service-___ person who puts customers first. What word completes the compound, the one that also describes a map turned to face north?",
+          "text": "A job ad wants a service-___ person who puts customers first. Fill the blank with a word also used for a map turned to face north.",
           "setting": "work"
         },
         {
-          "text": "Your friend plans every holiday around food, so you call her food-___, using the word for a person whose main focus is one thing.",
+          "text": "Your friend plans every holiday around food, so you call her food-___. The same word can mean you know which way you are facing.",
           "setting": "life"
         }
       ],
@@ -39,11 +39,11 @@
         "Easy to replace."
       ],
       "word_distractors": [
-        "harness",
         "finesse",
-        "executive presence",
-        "meat proxy",
-        "substrate"
+        "substrate",
+        "first order effects",
+        "north star",
+        "perusal"
       ],
       "tags": [
         "general"

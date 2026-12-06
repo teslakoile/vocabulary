@@ -16,14 +16,14 @@
       ],
       "definition": "To make a bad situation worse.",
       "caution": "It assigns blame, so saying a decision exacerbated an outage sounds like an accusation. Use it only for making something bad worse, never for growth or demand.",
-      "example": "The retry logic did not cause the outage, but it exacerbated it. We hammered a service that was already on its knees.",
+      "example": "The retry logic exacerbated the outage by hammering a service that was already struggling.",
       "cues": [
         {
-          "text": "In a post-incident review you need to say that an automatic retry turned a small failure into a two-hour one, without putting it on the person who wrote it.",
+          "text": "An automatic retry turned a small failure into a two-hour outage. In the review, which formal verb says what it did to the problem?",
           "setting": "work"
         },
         {
-          "text": "A hiring freeze meant to save money has made the delivery backlog worse, and you are explaining that to the sponsor who ordered the freeze.",
+          "text": "A hiring freeze meant to save money has made the backlog worse. What formal verb tells the sponsor what the freeze did?",
           "setting": "work"
         },
         {
@@ -43,11 +43,11 @@
         "To make something deliberately hard to understand."
       ],
       "word_distractors": [
-        "primitive",
-        "flywheel effect",
-        "bespoke",
         "rectify",
-        "race condition"
+        "race condition",
+        "first order effects",
+        "deliberate",
+        "tacit knowledge"
       ],
       "tags": [
         "general"

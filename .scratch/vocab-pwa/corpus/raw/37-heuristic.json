@@ -15,14 +15,14 @@
       ],
       "definition": "A quick, simple rule that is usually right but not always.",
       "caution": "Calling a rule a heuristic admits it can be wrong. Do not use it to soften a number that came from real analysis, and expect to be asked where the number came from.",
-      "example": "Triage runs on a heuristic today, anything over fifty thousand goes to a human, and we replace it the moment we have labelled data.",
+      "example": "Triage runs on a simple heuristic for now, where anything over fifty thousand goes to a person.",
       "cues": [
         {
-          "text": "You are shipping a triage rule that is really a threshold someone picked, and you want to be honest with the steering group about what it is without sinking the release.",
+          "text": "Your triage rule is a threshold someone picked that usually works. You want an honest word for it when you tell the steering group.",
           "setting": "work"
         },
         {
-          "text": "A director asks how the system decides what to escalate, and the truthful answer is a simple rule that catches most of the cases most of the time.",
+          "text": "A director asks how the system decides what to escalate. It uses a simple rule that catches most cases most of the time.",
           "setting": "work"
         },
         {
@@ -35,18 +35,18 @@
         }
       ],
       "distractors": [
-        "The basic truths you reason up from once precedent has been stripped away.",
+        "The basic truths you reason from after setting aside how it was done before.",
         "What someone can do but cannot fully explain, such as judgement or feel.",
         "A specific way that a system goes wrong.",
-        "A number given straight, with the caveats stripped out.",
+        "A number given directly, with all the caveats left out.",
         "Training signal a machine can check for itself rather than a person judging it."
       ],
       "word_distractors": [
+        "evergreen",
+        "finesse",
+        "squarely",
         "daily driver",
-        "hyperscaler",
-        "semantic layer",
-        "sleuthing",
-        "frontier"
+        "lean on"
       ],
       "tags": [
         "business"

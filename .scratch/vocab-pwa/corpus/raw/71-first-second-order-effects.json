@@ -17,10 +17,10 @@
       ],
       "definition": "The direct and immediate results of a change on the thing you changed.",
       "caution": "Calling something first order suggests you know what comes after it, and senior people will ask. In maths it can also mean a rough estimate, so say which you mean.",
-      "example": "The first order effect is that reviews get faster. What I actually care about is what happens to review quality once they do.",
+      "example": "The first order effect is that reviews get faster, but I also want to know what happens to their quality.",
       "cues": [
         {
-          "text": "A sponsor asks what the automation will do, and you want a term for the immediate, intended result before anyone asks what comes next.",
+          "text": "A sponsor asks what the automation will do. You want the term for its direct, immediate results, before any later ones.",
           "setting": "work"
         },
         {
@@ -32,23 +32,23 @@
           "setting": "work"
         },
         {
-          "text": "You are talking about a tax on sugary drinks and want the name for what it does straight away to prices, as distinct from what happens after.",
+          "text": "Talking about a tax on sugary drinks, you want the term for what it does to prices straight away.",
           "setting": "life"
         }
       ],
       "distractors": [
         "A loop in which each turn makes the next one easier and the whole thing speeds up.",
-        "The small set of things you know to be true once precedent has been stripped away.",
+        "The few basic facts you know are true without copying how others did it.",
         "A kind of input or output a system works in, such as text, images, audio or video.",
-        "Weight and seriousness in how a person carries themselves.",
+        "A serious, calm manner that makes people listen.",
         "A slice of the market defined by the industry it serves."
       ],
       "word_distractors": [
         "entrypoint",
-        "serialize",
-        "zeitgeist",
-        "frontrunner",
-        "continuum"
+        "play it by ear",
+        "asymmetric",
+        "stark",
+        "pick your brain"
       ],
       "tags": [
         "business"
@@ -70,14 +70,14 @@
       ],
       "definition": "The later results that follow once people and systems adapt to the first change.",
       "caution": "People often use it to block other people's ideas. If you raise it, be ready to name one, or you only add doubt.",
-      "example": "The second order effect is the one I'd watch: once reviewers trust the tool, they stop reading the diffs.",
+      "example": "A second order effect I'd watch for is reviewers trusting the tool so much that they stop reading the diffs.",
       "cues": [
         {
-          "text": "A proposal will obviously save time, and your worry is what people will quietly stop doing carefully once it does.",
+          "text": "A proposal will clearly save time. You worry about what people will later stop doing carefully because of it.",
           "setting": "work"
         },
         {
-          "text": "You are asking a team to think past the immediate benefit of a new incentive to how people will behave once they work out how it is measured.",
+          "text": "You ask a team to look past a new incentive's immediate benefit to how people will act once they learn how it is measured.",
           "setting": "work"
         },
         {
@@ -85,27 +85,27 @@
           "setting": "work"
         },
         {
-          "text": "A road near you is being widened, and you want the phrase for the later results, such as more people choosing to drive once the road feels faster.",
+          "text": "A road near you is being widened. You want the phrase for later results, such as more people driving once it feels faster.",
           "setting": "life"
         },
         {
-          "text": "A friend describes a new rule in their building, and you want the term for the indirect results that appeared once residents learned to get around it.",
+          "text": "A friend's building has a new rule. You want the term for the indirect results once residents learned to get around it.",
           "setting": "life"
         }
       ],
       "distractors": [
         "The place where raw tables and columns are mapped onto the words the business uses.",
         "A funded, staffed team that concentrates a scarce skill in one place and sets how it works.",
-        "Temporary structure that holds work up until the real thing can stand without it.",
-        "To work over the exact phrasing of something already drafted.",
+        "A temporary support that is removed once the real system works on its own.",
+        "To change the wording of a draft so that it reads better.",
         "The most senior people in a firm, spoken of as one group."
       ],
       "word_distractors": [
         "disparage",
+        "failure mode",
         "enmeshed",
         "scaffolding",
-        "build that muscle",
-        "advocate for"
+        "pattern-matching"
       ],
       "tags": [
         "business"

@@ -13,22 +13,22 @@
       ],
       "definition": "So small or easy that it is not worth spending time on.",
       "caution": "About other people's work it sounds dismissive. Even about your own work be careful, because people remember when a trivial change breaks something.",
-      "example": "The schema change is trivial; the migration for the three teams downstream is not.",
+      "example": "Don't worry about the schema change, it's trivial and I'll do it this afternoon.",
       "cues": [
         {
-          "text": "Your tech lead asks how big the config change is, and the honest answer is that reviewing it will take longer than making it.",
+          "text": "A tech lead asks the size of a config change. Reviewing it will take longer than making it. Which adjective fits?",
           "setting": "work"
         },
         {
-          "text": "You are separating the half of the migration that takes an afternoon from the half that takes a month, and you need the dismissive adjective for the easy half.",
+          "text": "Half your migration takes a month and half takes an afternoon. What slightly dismissive adjective fits the easy half?",
           "setting": "work"
         },
         {
-          "text": "A friend is agonising over two phone plans that differ by a pound a month, and you want a word for the size of that difference.",
+          "text": "A friend is agonising over two phone plans that differ by a pound a month. You tell her the difference is what?",
           "setting": "life"
         },
         {
-          "text": "Someone apologises at length for a favour that cost you nothing, and you want one adjective to wave it away.",
+          "text": "Someone keeps apologising for asking a favour that was no effort at all. Reassure them with one adjective for how small it was.",
           "setting": "life"
         }
       ],
@@ -41,10 +41,10 @@
       ],
       "word_distractors": [
         "sponsorship",
-        "evergreen",
-        "finesse",
         "misfire policy",
-        "pick your brain"
+        "pattern-matching",
+        "pick your brain",
+        "pedantic"
       ],
       "tags": [
         "general"
@@ -71,11 +71,11 @@
           "setting": "work"
         },
         {
-          "text": "You want to warn a project manager that a change she assumes is small reaches into three services, using understatement rather than alarm.",
+          "text": "A manager thinks a change is small, but it touches three services. What understated technical adjective warns her it isn't simple?",
           "setting": "work"
         },
         {
-          "text": "A friend asks whether getting the sofa up two flights of stairs is a job for two people, and it is a great deal more work than she thinks.",
+          "text": "A friend thinks getting the sofa upstairs is quick, but it's far harder. Which adjective is an engineer's dry way to say so?",
           "setting": "life"
         },
         {
@@ -91,11 +91,11 @@
         "Held up by a dependency on another team rather than by the work itself."
       ],
       "word_distractors": [
-        "broadly",
-        "serialize",
+        "primitive",
         "asymmetric",
         "ducks in a row",
-        "entrypoint"
+        "second order effects",
+        "myopic"
       ],
       "tags": [
         "general"

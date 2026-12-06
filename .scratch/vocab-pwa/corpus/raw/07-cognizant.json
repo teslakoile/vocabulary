@@ -14,11 +14,11 @@
         "proud of something"
       ],
       "definition": "Aware of something and visibly taking it into account when a decision is made.",
-      "caution": "Use it in writing, where it records that you knew about a risk. Out loud it sounds stiff, so say aware, and note that it is also the name of an IT company.",
-      "example": "We are cognizant of the concentration risk, and the phased rollout is the answer to it.",
+      "caution": "Use it in writing to show you knew about a risk, and say aware out loud, where it sounds stiff. It is also the name of an IT company.",
+      "example": "We're cognizant of the risk of relying on one vendor, which is why we're rolling out in phases.",
       "cues": [
         {
-          "text": "You are drafting a paper and want a formal way to record that the team already weighed the risk the committee is about to raise.",
+          "text": "In a committee paper, you need a formal adjective saying the team already knows about a risk and has taken it into account.",
           "setting": "work"
         },
         {
@@ -26,11 +26,11 @@
           "setting": "work"
         },
         {
-          "text": "Writing to a landlord about a repair, you want to acknowledge that he has other tenants without sounding casual about your own problem.",
+          "text": "Writing to a landlord about a repair, you want a formal adjective to say you know he has other tenants to think about.",
           "setting": "life"
         },
         {
-          "text": "Explaining a decision to a family member, you want a slightly formal way of saying their situation was in view the whole way through.",
+          "text": "You tell a relative you knew their situation and considered it throughout your decision. What slightly formal adjective says that?",
           "setting": "life"
         }
       ],
@@ -42,11 +42,11 @@
         "Trained in a procedure well enough to carry it out without checking the manual first."
       ],
       "word_distractors": [
-        "broad",
-        "contrived",
+        "exacerbate",
+        "ersatz",
         "fearless forecast",
-        "daily driver",
-        "lend itself"
+        "persist",
+        "oriented"
       ],
       "tags": [
         "general"

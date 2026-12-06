@@ -1,0 +1,55 @@
+{
+  "id": "e_f3caca45-5b03-4ebb-ab11-929c03341b67",
+  "headword": "pedantic",
+  "senses": [
+    {
+      "term": "pedantic",
+      "accepted": [],
+      "gloss": "too fussy about small rules",
+      "gloss_distractors": [
+        "careless with important facts",
+        "quick to agree with anyone",
+        "slow to speak up"
+      ],
+      "definition": "Caring too much about small details and rules, especially when correcting others.",
+      "caution": "It is a criticism. 'To be pedantic' can soften a small correction of your own, though some still find it annoying.",
+      "example": "At the risk of being pedantic, the report says weekly and the dashboard says monthly.",
+      "cues": [
+        {
+          "text": "A reviewer blocks your change over one comma in a comment. What critical adjective describes the reviewer?",
+          "setting": "work"
+        },
+        {
+          "text": "You are about to fix a tiny wording slip in a meeting and open with 'At the risk of being ___'.",
+          "setting": "work"
+        },
+        {
+          "text": "A manager returns an expense claim because one date is in the wrong format. What adjective means fussy about small rules?",
+          "setting": "work"
+        },
+        {
+          "text": "Your friend stops your story to insist it was a Tuesday, which changes nothing. What adjective fits them?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "Ready to agree with whatever the most senior person in the room says, even when it is clearly wrong.",
+        "So eager to finish a piece of work that important checks are skipped and mistakes are left in it.",
+        "Unsure what to decide.",
+        "Proud of one's own success.",
+        "Cold and distant with new people."
+      ],
+      "word_distractors": [
+        "substrate",
+        "mass market",
+        "tectonic shift",
+        "verifiable rewards",
+        "failure mode"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

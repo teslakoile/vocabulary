@@ -16,18 +16,18 @@
       ],
       "definition": "Safe to run more than once, because running it again leaves the same end state.",
       "caution": "Others will add automatic retries because of it, so say it only if a second run changes nothing. With non-technical people, say the job is safe to run again.",
-      "example": "The ingestion job has to be idempotent. The scheduler will retry it on failure and we cannot end up with last night's rows twice.",
+      "example": "The ingestion job has to be idempotent, because the scheduler retries it and we can't load last night's rows twice.",
       "cues": [
         {
-          "text": "Two overlapping schedules mean a batch job can be triggered twice in the same hour, and you are writing the one property it must have before you will sign it off.",
+          "text": "Two schedules can fire the same batch job twice in an hour. What technical adjective says a second run must change nothing?",
           "setting": "work"
         },
         {
-          "text": "A payments integration will be retried automatically on timeout, and you are naming the requirement that keeps a customer from being charged two or three times.",
+          "text": "Payment requests are retried after a timeout. To avoid charging a customer twice, the endpoint has to be what?",
           "setting": "work"
         },
         {
-          "text": "In a design review someone proposes an endpoint that appends a row on every call, and you want to name what it is missing before it goes near production.",
+          "text": "A proposed endpoint adds a new row every time the same call is repeated. In review, you say it must be redesigned to be what?",
           "setting": "work"
         }
       ],
@@ -40,7 +40,7 @@
       ],
       "word_distractors": [
         "serialize",
-        "advocate for",
+        "capricious",
         "ephemeral",
         "long-horizon",
         "obfuscate"

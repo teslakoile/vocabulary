@@ -14,7 +14,7 @@
         "two groups with nothing shared"
       ],
       "definition": "A set that holds everything another set holds, and more besides.",
-      "caution": "It is a precise claim, so if any of the old one is missing, say covers most of instead. Used loosely about people's skills, it reads as a ranking of people.",
+      "caution": "It is an exact claim, so if anything is missing, say covers most of instead. Used loosely about people's skills, it sounds like ranking them.",
       "example": "The new API is a strict superset of the old one, so nothing anybody has built stops working.",
       "cues": [
         {
@@ -30,7 +30,7 @@
           "setting": "work"
         },
         {
-          "text": "You are pushing back on a migration plan because the target must contain everything the current system does plus the new features, and today it covers only most of it. You want the word for what the target has to be.",
+          "text": "A migration target covers only most of the current system. It must hold all of it plus new features. Name what it has to be.",
           "setting": "work"
         }
       ],
@@ -39,7 +39,7 @@
         "An isolated environment where something runs without touching anything real.",
         "A rule of thumb that gets you a good enough answer quickly.",
         "To make a bad situation worse.",
-        "Alert and responsive to signals, adjusting early."
+        "Quick to notice small signals and to adjust."
       ],
       "word_distractors": [
         "substantial",

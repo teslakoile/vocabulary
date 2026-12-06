@@ -27,8 +27,8 @@ export default function SecretGate({ rejected, onAccepted }: Props) {
           <h1 className="headword">{rejected ? 'Key Refused' : 'Enter Key'}</h1>
           <p className="max-w-[34ch] text-lead">
             {rejected
-              ? 'The server did not accept the key stored on this device. Paste it again.'
-              : 'This is stored on this device only, and there is no way to recover it. Keep a copy in your password manager.'}
+              ? 'The server did not accept the key saved on this device. Paste it again.'
+              : "Saved on this device only, and it can't be recovered. Keep a copy in your password manager."}
           </p>
         </div>
 

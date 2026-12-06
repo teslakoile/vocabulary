@@ -13,33 +13,33 @@
       ],
       "definition": "Directly and without hedging, usually about where something belongs or who owns it.",
       "caution": "Use it about who owns something or which group it belongs in. If the point is still disputed, it overclaims and invites people to push back.",
-      "example": "Cost governance sits squarely with the platform team, not with each product.",
+      "example": "Cost control sits squarely with the platform team.",
       "cues": [
         {
           "text": "A director asks who owns model evaluation. It is the platform team, and you want to say so in a way that ends the question.",
           "setting": "work"
         },
         {
-          "text": "Legal asks whether the new regulation covers your product. It does, entirely, and you want one adverb that removes the wiggle room.",
+          "text": "Legal asks if a new regulation covers your product. It falls right inside it. Which adverb says so and leaves no doubt?",
           "setting": "work"
         },
         {
-          "text": "You are writing a post-incident memo and need to place accountability without softening it.",
+          "text": "In a post-incident memo, you want an adverb that puts the blame on one team and does not soften it.",
           "setting": "work"
         },
         {
-          "text": "You forgot a friend's birthday. You want to take the blame without excuses or explanation.",
+          "text": "You forgot a friend's birthday. You want an adverb for taking the blame fully, with no excuses.",
           "setting": "life"
         },
         {
-          "text": "Someone asks whether a film counts as science fiction. It does, unambiguously, and you want to say so without qualifying.",
+          "text": "Someone asks if a film counts as science fiction. You want the adverb for saying it falls right inside the genre.",
           "setting": "life"
         }
       ],
       "distractors": [
-        "Tangled into something so completely that you can no longer act or be understood alone.",
-        "A voluntary group of people doing the same kind of work who meet to trade what they learn.",
-        "Temporary structure that holds work up until the real thing can stand alone.",
+        "So closely tied to something that you can no longer act or be understood on your own.",
+        "A voluntary group of people doing the same kind of work who meet to share what they learn.",
+        "A temporary support that is removed once the real system works by itself.",
         "To make a bad situation worse.",
         "Using far more words than the point needs."
       ],
@@ -47,8 +47,8 @@
         "community of practice",
         "dual-write problem",
         "hot-swap",
-        "trivial",
-        "attuned"
+        "bespoke",
+        "rectify"
       ],
       "tags": [
         "general"

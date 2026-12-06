@@ -17,19 +17,19 @@
         "an expired login that blocks access"
       ],
       "definition": "The risk that updating two systems one after the other leaves them with different data.",
-      "caution": "It names the risk, not the fix. If the second update fails after the first succeeds, nothing rolls back, so say which two systems you mean.",
-      "example": "We save the order and then publish the event as two steps, which is a dual-write problem if the second step fails.",
+      "caution": "The term only describes the risk. If the second update fails, the first is not rolled back, so say which two systems you mean.",
+      "example": "Saving the order and then publishing the event is a dual-write problem, because the second step can fail on its own.",
       "cues": [
         {
-          "text": "Your service saves an order to the database and then sends a message to a queue as two separate steps, and the send fails after the save succeeds. You name the design flaw in the review.",
+          "text": "Your service saves an order to the database, then separately messages a queue, and that send fails. Name the design flaw.",
           "setting": "work"
         },
         {
-          "text": "A search index and the main database should always hold the same records, but a crash between the two updates leaves them different. What is this problem called?",
+          "text": "A crash between updating the database and the search index leaves them with different records. What is this design flaw called?",
           "setting": "work"
         },
         {
-          "text": "An architect proposes an outbox table to avoid a flaw where two systems are changed one after the other with no shared transaction. You want the name of that flaw.",
+          "text": "An architect suggests an outbox table because two systems are updated one by one with no shared transaction. Name that flaw.",
           "setting": "work"
         }
       ],
@@ -41,8 +41,8 @@
         "A query that scans every row of a large table."
       ],
       "word_distractors": [
-        "persist",
-        "asymmetric",
+        "ducks in a row",
+        "obfuscate",
         "community of practice",
         "attuned",
         "pick your brain"

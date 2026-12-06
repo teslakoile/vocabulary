@@ -1,0 +1,55 @@
+{
+  "id": "e_f7317901-9afd-49f0-a335-85aa96e5406c",
+  "headword": "ersatz",
+  "senses": [
+    {
+      "term": "ersatz",
+      "accepted": [],
+      "gloss": "fake and not as good",
+      "gloss_distractors": [
+        "rare and highly valued",
+        "new and not yet tested",
+        "old and worn"
+      ],
+      "definition": "Used in place of the real thing and clearly not as good.",
+      "caution": "It is a bookish put-down. If the replacement works well, say substitute or alternative.",
+      "example": "The ersatz coffee from the office machine is why everyone walks to the cafe.",
+      "cues": [
+        {
+          "text": "A team swaps real user research for three staff guessing what customers think. What bookish adjective fits that poor stand-in?",
+          "setting": "work"
+        },
+        {
+          "text": "A demo runs on made-up data that behaves nothing like yours. What bookish adjective says it is a poor imitation of the real thing?",
+          "setting": "work"
+        },
+        {
+          "text": "A cafe serves a roasted barley drink and calls it coffee. What bookish adjective says it is a poor replacement?",
+          "setting": "life"
+        },
+        {
+          "text": "A theme park builds a plastic copy of an old village square. What bookish adjective says it is an inferior imitation?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "Made by hand in very small numbers and prized by the people who know the craft well.",
+        "Kept ready as a spare in case the main one breaks down without giving any warning.",
+        "Copied with permission.",
+        "Much older than it looks.",
+        "Built to last for years."
+      ],
+      "word_distractors": [
+        "eschew",
+        "frontrunner",
+        "disparage",
+        "flywheel effect",
+        "capricious"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

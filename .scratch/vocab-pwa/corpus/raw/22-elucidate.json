@@ -13,38 +13,38 @@
       ],
       "definition": "To explain something already said or written by laying out the reasoning behind it.",
       "caution": "It is formal and can sound stiff out loud. Asking someone to elucidate says they were unclear, so use it about a document rather than about the person who wrote it.",
-      "example": "The deck lands the recommendation but never elucidates how we got to that number, and that is the part the committee will push on.",
+      "example": "The deck never elucidates how we got to that number, and the committee will push on that.",
       "cues": [
         {
-          "text": "A steering committee accepts your recommendation but says the reasoning behind one number is a black box. You are writing back to promise the appendix will open it up.",
+          "text": "A committee can't follow the reasoning behind one number. You reply, with a formal verb, that your appendix will explain it.",
           "setting": "work"
         },
         {
-          "text": "A colleague's design doc states a decision without showing the trade-off behind it, and in review you want to ask them to bring that reasoning into the open.",
+          "text": "A design doc states a decision but skips the reasoning. In review, what formal verb asks the author to explain that reasoning fully?",
           "setting": "work"
         },
         {
-          "text": "Your father repeats the conclusion of a health article without any of what it argued, and you want him to take you through the actual case it made.",
+          "text": "Your father gives only a health article's conclusion. Ask him, using a formal verb, to explain the argument behind it.",
           "setting": "life"
         },
         {
-          "text": "A book group is stuck on a chapter that one member plainly understood, and you want to invite them to open it up for everyone.",
+          "text": "Only one person in your book group understood a hard chapter. You want a formal verb for inviting her to explain it to everyone.",
           "setting": "life"
         }
       ],
       "distractors": [
-        "To make something deliberately hard to follow so the plain version stays out of reach.",
+        "To make something hard to follow on purpose so that readers miss the plain facts.",
         "To go back over a draft and tighten the phrasing without changing what it says.",
         "To back a claim with evidence that someone else can go and check for themselves.",
         "To put right something that was wrong, such as an error, an imbalance, or a missed duty.",
         "To ask someone to talk through what they have learned, informally and without an agenda."
       ],
       "word_distractors": [
-        "despondent",
         "flywheel effect",
+        "hallmark",
         "misfire policy",
-        "modality",
-        "oriented"
+        "capricious",
+        "modality"
       ],
       "tags": [
         "general"

@@ -15,22 +15,22 @@
       ],
       "definition": "The basic truths you build an answer up from instead of copying how it is usually done.",
       "caution": "Saying you are going back to first principles suggests past work was careless, so name the assumptions you are dropping. It is also slow, so save it for decisions that need it.",
-      "example": "Before we copy the vendor's architecture wholesale, give me one pass from first principles. What do we actually need to be true here?",
+      "example": "Before we copy the vendor's design, let's work out from first principles what we actually need.",
       "cues": [
         {
-          "text": "Everyone in the industry does it one way and nobody in the room can say why. You want to propose spending a day working the problem out from scratch instead of inheriting the answer.",
+          "text": "Everyone in the industry does it one way and nobody can say why. You want to reason it out again from basic truths. Name those truths.",
           "setting": "work"
         },
         {
-          "text": "A cost model has been carried forward from an old project for three years, and you want to argue for rebuilding it out of what the components cost today.",
+          "text": "A cost model has been copied from an old project for three years. You argue for rebuilding it from what each component costs today.",
           "setting": "work"
         },
         {
-          "text": "You are weighing whether to buy or rent and realise every opinion you hold came from your parents, so you decide to work it out again from the basic facts of your own income and costs.",
+          "text": "Your views on buying or renting all came from your parents. You decide to work it out again from the basic facts of your income and costs.",
           "setting": "life"
         },
         {
-          "text": "A friend's business plan copies a competitor's pricing to the pound. You want to suggest working out what the thing costs to make and what it is worth to a customer, before looking at anyone else's number.",
+          "text": "A friend copied a rival's price exactly. You suggest starting from the basics: what it costs to make and what it is worth to a buyer.",
           "setting": "life"
         }
       ],
@@ -39,14 +39,14 @@
         "The underlying layer everything above it runs on and takes for granted.",
         "The direct consequences of a change, before anyone has adapted to it.",
         "What someone can do but cannot fully explain, such as judgement, feel, or a sense of fit.",
-        "The approvals and preparation done in advance of a moment where a gap would cost you dearly."
+        "The approvals and preparation completed in advance so that nothing is missing on the day."
       ],
       "word_distractors": [
+        "evergreen",
+        "knee-jerk reaction",
         "verifiable rewards",
-        "eschew",
-        "cognizant",
-        "failure mode",
-        "squarely"
+        "adversarial",
+        "disparage"
       ],
       "tags": [
         "business"

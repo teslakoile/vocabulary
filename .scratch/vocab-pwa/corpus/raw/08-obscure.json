@@ -17,19 +17,19 @@
         "to check for errors"
       ],
       "definition": "To keep something from being seen or understood, often without meaning to.",
-      "caution": "It blames nobody, unlike obfuscate, which says someone meant to mislead. Use it about things such as charts, since about a person's explanation it is still a criticism.",
-      "example": "The monthly average obscures the two days when latency tripled, so let us show the daily line instead.",
+      "caution": "Unlike obfuscate, it does not say anyone meant to mislead. Use it about things like charts, because about someone's explanation it is still a criticism.",
+      "example": "The monthly average obscures the two days when latency tripled, so let's show the daily line instead.",
       "cues": [
         {
           "text": "A monthly rollup is hiding the two bad days inside it, and you want a neutral word for what the rollup is doing.",
           "setting": "work"
         },
         {
-          "text": "A summary metric is correct but stops people seeing the variance underneath, and you want to say so without implying anyone did it on purpose.",
+          "text": "A correct summary metric stops people seeing the variance underneath. What is it doing, in a formal word that blames nobody?",
           "setting": "work"
         },
         {
-          "text": "Fog has taken the mountains at the end of the valley out of view, and you want a slightly formal word for what it is doing.",
+          "text": "Fog is blocking your view of the mountains. In slightly formal English, what is it doing to them?",
           "setting": "life"
         }
       ],
@@ -41,11 +41,11 @@
         "To repeat a point until everyone in the room has heard it at least once."
       ],
       "word_distractors": [
-        "community of practice",
-        "semantic layer",
-        "persistence",
-        "adversarial",
-        "dual-write problem"
+        "vertical",
+        "verbose",
+        "by and large",
+        "nontrivial",
+        "run it by you"
       ],
       "tags": [
         "general"

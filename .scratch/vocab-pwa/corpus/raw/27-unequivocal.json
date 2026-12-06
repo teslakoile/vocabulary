@@ -15,22 +15,22 @@
       ],
       "definition": "Stated so clearly that it can only be read one way.",
       "caution": "Use it for statements and evidence rather than for people. If you call your own results unequivocal, others will look hard for one case that proves you wrong.",
-      "example": "The board came back unequivocal on this: no client data leaves the tenancy, under any structure.",
+      "example": "The board was unequivocal that no client data can leave our tenancy.",
       "cues": [
         {
-          "text": "You are relaying a decision from the top that came with no conditions attached, and people keep asking where the wiggle room is.",
+          "text": "Leadership's decision leaves no room for another reading, yet people keep asking for exceptions. Describe it in one formal adjective.",
           "setting": "work"
         },
         {
-          "text": "A regulator's letter allows exactly one reading, and you are summarising it for a team that would very much like it to allow two.",
+          "text": "A regulator's letter can only be read one way, though your team wishes otherwise. What formal adjective describes its wording?",
           "setting": "work"
         },
         {
-          "text": "Your doctor's advice about the medication came without a single hedge, and a relative keeps hunting for the loophole.",
+          "text": "Your doctor's advice about a medicine was completely clear, with no maybes, but a relative keeps looking for a loophole.",
           "setting": "life"
         },
         {
-          "text": "A friend asks whether your partner is genuinely on board with the move. She said yes in a way that left nothing open.",
+          "text": "A friend asks if your partner really agrees to the move. Her yes was totally clear and left no doubt at all.",
           "setting": "life"
         }
       ],
@@ -44,9 +44,9 @@
       "word_distractors": [
         "primitive",
         "persist",
+        "attuned",
         "disambiguate",
-        "panopticon",
-        "run it by you"
+        "fan-out"
       ],
       "tags": [
         "general"

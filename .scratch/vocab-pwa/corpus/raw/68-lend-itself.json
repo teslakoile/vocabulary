@@ -16,15 +16,15 @@
         "to be out of date"
       ],
       "definition": "To have qualities that make a particular use easy or natural.",
-      "caution": "It claims only a good fit, though people hear it as support, and sharp readers notice the room it leaves you to back out. Followed by something bad, it becomes a criticism.",
-      "example": "Reconciliation lends itself to this — the rules are stable and every answer is checkable.",
+      "caution": "People may hear support, but it only claims a good fit and leaves you room to back out. Followed by something bad, it is a criticism.",
+      "example": "Reconciliation lends itself to automation because the rules are stable and every answer can be checked.",
       "cues": [
         {
-          "text": "An MD asks which of five processes you would automate first, and you want to say one of them is naturally shaped for it without promising the outcome.",
+          "text": "An MD asks which process to automate first. You want a verb phrase saying one is naturally suited to it, without promising results.",
           "setting": "work"
         },
         {
-          "text": "You are pushing back on a proposed use case where the data is noisy and the answer is a judgement call, so the method fits it badly.",
+          "text": "You push back on a use case with noisy data and judgement calls. You want a verb phrase to say it does not suit the method.",
           "setting": "work"
         },
         {
@@ -42,17 +42,17 @@
       ],
       "distractors": [
         "To settle which of two possible readings was meant by adding the detail that rules one out.",
-        "To rely on someone or something to carry part of the weight for you.",
+        "To rely on someone or something for help with part of your work.",
         "To ask someone to talk through what they have learned, informally and off the record.",
         "To make a bad situation worse.",
         "Done quietly so as not to be seen doing it."
       ],
       "word_distractors": [
-        "idempotent",
         "panopticon",
         "advocate",
-        "exacerbate",
-        "fearless forecast"
+        "asymmetric",
+        "buy-in",
+        "ephemeral"
       ],
       "tags": [
         "general"

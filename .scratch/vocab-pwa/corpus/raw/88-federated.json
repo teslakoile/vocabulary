@@ -26,7 +26,7 @@
           "setting": "work"
         },
         {
-          "text": "Staff sign in with their company account, and a dozen outside tools, each run by a different vendor with its own rules, agree to trust that one login. You want the adjective for this kind of identity setup.",
+          "text": "A dozen outside vendors keep their own rules but all trust your company login. What adjective describes this identity setup?",
           "setting": "work"
         },
         {
@@ -42,11 +42,11 @@
         "Moved from an old platform to a new one in small steps, so that users do not notice any change at all."
       ],
       "word_distractors": [
-        "harness",
-        "balustrade",
+        "pedantic",
         "semantic layer",
         "disparage",
-        "stark"
+        "stark",
+        "lean on"
       ],
       "tags": [
         "tech"
@@ -89,11 +89,11 @@
         "Free from any central government, with each town making every one of its own laws without outside say."
       ],
       "word_distractors": [
-        "disambiguate",
         "entrypoint",
+        "bolster",
         "oriented",
         "top brass",
-        "verifiability"
+        "heirloom"
       ],
       "tags": [
         "general"

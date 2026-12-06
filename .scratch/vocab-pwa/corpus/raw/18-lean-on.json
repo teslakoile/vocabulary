@@ -19,15 +19,15 @@
       "example": "For the regulatory wording we leaned on Legal rather than inventing our own language.",
       "cues": [
         {
-          "text": "You are explaining how the team delivered a compliance section without hiring an expert: somebody else's knowledge carried it.",
+          "text": "Your team wrote a compliance section by relying on someone else's expert knowledge. What informal two-word verb says that?",
           "setting": "work"
         },
         {
-          "text": "In a design discussion you want to say the new service should rely on the identity system that already exists rather than build its own, and you want an informal two-word verb for that.",
+          "text": "The new service should rely on the existing identity system instead of building its own. What informal two-word verb says that?",
           "setting": "work"
         },
         {
-          "text": "You are telling a sponsor the team should rely on what it already does well rather than chase a new area, and you want the informal two-word verb for depending on a strength.",
+          "text": "You advise a sponsor to have the team rely on what it already does well. What informal two-word verb means relying on a strength?",
           "setting": "work"
         },
         {
@@ -47,11 +47,11 @@
         "To deliberately do without something you could easily have had, as a matter of principle."
       ],
       "word_distractors": [
-        "frontrunner",
-        "in pockets",
         "first principles",
-        "primitive",
-        "evergreen"
+        "dogfooding",
+        "run it by you",
+        "sleuthing",
+        "institutional knowledge"
       ],
       "tags": [
         "general"

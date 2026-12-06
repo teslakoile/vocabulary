@@ -150,7 +150,7 @@ export default function App() {
     return (
       <Shell className="justify-center">
         <Empty icon={Share}>
-          Nothing cached yet, and the server is not reachable. Open this again once you have a
+          Nothing saved yet, and the server can't be reached. Open this again once you have a
           connection.
         </Empty>
       </Shell>
@@ -214,8 +214,7 @@ export default function App() {
               </>
             }
           >
-            A word at 1pm each day on this device, so this stays a habit. Turning it on elsewhere
-            too is fine.
+            Get a word at 1pm each day on this device. Turning it on elsewhere too is fine.
           </Notice>
         </div>
       )}
@@ -233,7 +232,9 @@ export default function App() {
       {view === 'browse' && (
         <Browse snapshot={snapshot} onSnapshot={setSnapshot} onClose={() => setView('review')} />
       )}
-      {view === 'capture' && <Capture onClose={() => setView('review')} onCaptured={refresh} />}
+      {view === 'capture' && (
+        <Capture entries={snapshot.entries} onClose={() => setView('review')} onCaptured={refresh} />
+      )}
     </div>
   );
 }

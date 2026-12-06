@@ -18,35 +18,35 @@
       "example": "If every prompt is logged and reviewed, we've built a panopticon and people will stop experimenting.",
       "cues": [
         {
-          "text": "You are arguing against logging every internal AI interaction, and you want the word for a workplace where anyone might be watched at any moment, so everyone acts as if they are.",
+          "text": "You argue against logging all internal AI use. Name a workplace where anyone might be watched, so everyone acts as if they are.",
           "setting": "work"
         },
         {
-          "text": "A colleague proposes recording all agent sessions for quality review. You want a word for the kind of place the tool becomes when any session might be watched.",
+          "text": "A colleague wants all agent sessions recorded for review. Name the kind of place the tool becomes when any session may be watched.",
           "setting": "work"
         },
         {
-          "text": "You are describing a neighbourhood where every corner has a camera, and how differently people carry themselves there.",
+          "text": "A neighbourhood has cameras on every corner, and people behave as if always watched. You want one word for such a place.",
           "setting": "life"
         },
         {
-          "text": "Talking about social media with a friend, you want the word for a place whose power comes from the possibility of being watched rather than the fact of it.",
+          "text": "Talking with a friend about social media, you want the word for a place that controls people because they might be watched.",
           "setting": "life"
         }
       ],
       "distractors": [
-        "A funded, staffed team that concentrates a scarce capability and sets how it is used.",
-        "A voluntary group of people doing the same work who meet to trade what they are learning.",
+        "A funded, staffed team that holds a rare skill in one place and decides how it is used.",
+        "A voluntary group of people doing the same work who meet to share what they are learning.",
         "A rig that exercises a system to see how it behaves.",
         "To put right something that was wrong.",
         "Proceeding by small additions, each standing on its own."
       ],
       "word_distractors": [
+        "meat proxy",
+        "harness",
+        "dual-write problem",
         "blanket approval",
-        "executive presence",
-        "carte blanche",
-        "myopic",
-        "adversarial"
+        "watch outs"
       ],
       "tags": [
         "general"

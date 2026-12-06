@@ -1,0 +1,55 @@
+{
+  "id": "e_855e1f94-d5bf-4138-883e-666ad9bfb5eb",
+  "headword": "capricious",
+  "senses": [
+    {
+      "term": "capricious",
+      "accepted": [],
+      "gloss": "changing without reason",
+      "gloss_distractors": [
+        "slow to change course",
+        "careful about every detail",
+        "easy to please"
+      ],
+      "definition": "Likely to change suddenly for no clear reason.",
+      "caution": "It criticises a person's judgment, so take care using it about a boss or client. Inconsistent is softer.",
+      "example": "The approval process feels capricious. The same request passes one week and fails the next.",
+      "cues": [
+        {
+          "text": "A director approves a plan on Monday and kills it on Wednesday, with no reason either time. What adjective describes the director?",
+          "setting": "work"
+        },
+        {
+          "text": "A client changes the brief every few days, seemingly on passing moods. What formal adjective fits the client?",
+          "setting": "work"
+        },
+        {
+          "text": "Bonuses at a firm seem to depend on the mood of the day. What formal adjective describes how they are decided?",
+          "setting": "work"
+        },
+        {
+          "text": "Mountain weather swings from sun to hail and back with no warning. What adjective says it changes on a whim?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "Slow to change an opinion, even after strong evidence has been shown several times.",
+        "Generous with time and money, often before anyone has had the chance to ask for either.",
+        "Hard to please.",
+        "Eager to learn new things.",
+        "Strict about every rule."
+      ],
+      "word_distractors": [
+        "idempotent",
+        "substantiate",
+        "lay of the land",
+        "blanket approval",
+        "persistence"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

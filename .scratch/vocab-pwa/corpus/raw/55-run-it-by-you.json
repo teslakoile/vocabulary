@@ -43,18 +43,18 @@
         }
       ],
       "distractors": [
-        "To make something deliberately hard to understand so the plain version stays out of reach.",
+        "To make something deliberately hard to understand, even for a careful reader.",
         "To settle which of two possible readings is the one that was meant.",
-        "To write something down somewhere it will outlive whatever made it.",
+        "To save something somewhere so it still exists after the program stops.",
         "To use your own product for real work before you ask anyone else to use it.",
         "To speak about someone in a way that lowers them, usually in passing."
       ],
       "word_distractors": [
         "verifiable rewards",
         "play it by ear",
-        "serialize",
-        "vertical",
-        "substrate"
+        "substrate",
+        "unequivocal",
+        "broadly"
       ],
       "tags": [
         "general"

@@ -17,14 +17,14 @@
       ],
       "definition": "Lopsided between two sides, such as a small possible loss against a much bigger gain.",
       "caution": "It says nothing about how likely something is. Use it only if you can say which side is bigger and by roughly how much, because investors will ask for both numbers.",
-      "example": "The pilot is asymmetric: worst case we lose a quarter of one team's time, best case we retire two vendors.",
+      "example": "The pilot is asymmetric, since we risk a quarter of one team's time and could retire two vendors.",
       "cues": [
         {
-          "text": "You are pitching a small pilot to a sponsor. The cost is capped at one quarter of a team's time and the payoff, if it lands, is retiring two suppliers, and you want the word for that shape.",
+          "text": "A pilot risks at most a quarter of a team's time but could retire two suppliers. You want the word for a bet shaped like that.",
           "setting": "work"
         },
         {
-          "text": "An investment committee asks why you would take a chance that will probably fail, and your answer is about the size of the two outcomes rather than the odds.",
+          "text": "A committee asks why back a likely failure. The possible gain is far bigger than the possible loss. Which adjective fits?",
           "setting": "work"
         },
         {
@@ -32,7 +32,7 @@
           "setting": "work"
         },
         {
-          "text": "A friend asks whether to send a speculative application for a job they almost certainly will not get. It costs them an evening and it could change their decade.",
+          "text": "A friend doubts a long-shot job application is worth it. It costs one evening and could change their life. What word describes that bet?",
           "setting": "life"
         },
         {
@@ -43,16 +43,16 @@
       "distractors": [
         "Harder or larger than the person asking has assumed it would be.",
         "Big enough to matter, said of an amount, a change, or a piece of work.",
-        "A range with no natural joints in it, where the cases shade into one another.",
+        "A range with no clear breaks, where one case blends gradually into the next.",
         "A structure where everyone can be watched at any moment and nobody knows when they are.",
         "Training signal a machine can check for itself rather than a person having to judge it."
       ],
       "word_distractors": [
         "evergreen",
         "front and center",
-        "enmeshed",
-        "sycophantic",
-        "institutional knowledge"
+        "gravitas",
+        "flywheel effect",
+        "myopic"
       ],
       "tags": [
         "general"

@@ -22,7 +22,7 @@
           "setting": "work"
         },
         {
-          "text": "A sponsor asks why an automated pipeline still has a person in the middle of it, and you explain that the person is a temporary support who goes once the pipeline works alone.",
+          "text": "A sponsor asks why a person sits mid-pipeline. You explain they are a temporary support who leaves once the pipeline works alone.",
           "setting": "work"
         },
         {
@@ -39,14 +39,14 @@
         "A rig that drives a system from outside to see how it behaves.",
         "Lasting only briefly, and created for one use before being thrown away.",
         "A basic building block a platform hands you and expects you to compose things out of.",
-        "The preparation done in advance of a moment where a gap would cost you dearly."
+        "The preparation done ahead of an event so that nothing is missing on the day."
       ],
       "word_distractors": [
         "incremental",
         "substantiate",
-        "disparage",
         "substantial",
-        "ducks in a row"
+        "ducks in a row",
+        "long-horizon"
       ],
       "tags": [
         "tech"
@@ -67,15 +67,15 @@
       "example": "The model is fine, but our harness drops tool results once the context fills up.",
       "cues": [
         {
-          "text": "An agent keeps losing track of its tool results, and you suspect the code wrapped around the model rather than the model itself.",
+          "text": "An agent keeps losing its tool results. You blame the code wrapped around the model, which runs it and calls its tools.",
           "setting": "work"
         },
         {
-          "text": "You are comparing two coding agents that use the same underlying model and want a word for the part that actually differs.",
+          "text": "Two coding agents use the same model. You want the word for the software that runs the model in each, which is what differs.",
           "setting": "work"
         },
         {
-          "text": "A director asks what your team built if the model came from a vendor, and you want the name for your part.",
+          "text": "A director asks what your team built if the model is a vendor's. You name the software that runs it and calls its tools.",
           "setting": "work"
         }
       ],
@@ -87,11 +87,11 @@
         "The data centre hardware a model runs on, including the chips, memory and cooling it needs."
       ],
       "word_distractors": [
-        "persistence",
-        "myopic",
-        "by and large",
-        "tacit knowledge",
-        "balustrade"
+        "dual-write problem",
+        "ersatz",
+        "pattern-matching",
+        "substantial",
+        "misfire policy"
       ],
       "tags": [
         "tech"
@@ -131,14 +131,14 @@
         "A rig that drives a system from outside to see how it behaves.",
         "Present in scattered, isolated places rather than across the whole.",
         "Using your own product for real work before you ask anyone else to.",
-        "One of the handful of cloud providers running compute and storage at planetary scale."
+        "One of the few cloud providers that runs computing and storage on a worldwide scale."
       ],
       "word_distractors": [
         "mass market",
-        "mold breaker",
-        "hyperscaler",
-        "ducks in a row",
-        "obfuscate"
+        "obfuscate",
+        "build that muscle",
+        "heuristic",
+        "frontrunner"
       ],
       "tags": [
         "tech"
@@ -170,7 +170,7 @@
           "setting": "work"
         },
         {
-          "text": "You are explaining that the model did not get smarter, the team gave it a checklist and worked examples to follow.",
+          "text": "You explain that the gains came from a checklist and worked examples the team added around the same model.",
           "setting": "work"
         }
       ],
@@ -186,7 +186,7 @@
         "by and large",
         "watch outs",
         "sleuthing",
-        "fearless forecast"
+        "executive presence"
       ],
       "tags": [
         "tech"

@@ -20,14 +20,14 @@
       ],
       "definition": "To build a skill through repeated practice instead of one-off training.",
       "caution": "It says the skill is missing today. About another team it is a criticism, and to a busy team it means more work, so name the actual practice and who will do it.",
-      "example": "We can buy the first three evaluations in. If we want this capability in-house, at some point we have to build that muscle ourselves.",
+      "example": "We can pay for the first few evaluations, but at some point we have to build that muscle ourselves.",
       "cues": [
         {
           "text": "Your team keeps handing evaluation work to a consultancy, and you want to argue for doing it in-house repeatedly until they are good at it.",
           "setting": "work"
         },
         {
-          "text": "A director asks why you give juniors the client presentations when a senior would do better today, and your answer is that they only get good at it by doing it again and again.",
+          "text": "A director asks why juniors give client talks when seniors would do better. You say they only get good by doing it again and again.",
           "setting": "work"
         },
         {
@@ -35,7 +35,7 @@
           "setting": "life"
         },
         {
-          "text": "A relative says they are no good at making small talk, and you explain that the skill only grows if they practise it at every party until it feels normal.",
+          "text": "A relative says they're bad at small talk. You say the skill only grows if they practise at every party until it feels normal.",
           "setting": "life"
         }
       ],
@@ -47,11 +47,11 @@
         "To put right something that was wrong."
       ],
       "word_distractors": [
+        "advocate",
         "nontrivial",
-        "front and center",
-        "pick your brain",
-        "sleuthing",
-        "inroads"
+        "attuned",
+        "mold breaker",
+        "front and center"
       ],
       "tags": [
         "general"

@@ -15,18 +15,18 @@
       ],
       "definition": "A person who argues for you when you are not there.",
       "caution": "Naming someone as your advocate gives them a job they may not have agreed to, and can expose them in front of peers. Lawyers hear it as meaning legal counsel.",
-      "example": "We don't need everyone convinced. We need one advocate on that committee who'll say it when we're not in the room.",
+      "example": "We need one advocate on that committee who will argue for us when we're not in the room.",
       "cues": [
         {
           "text": "You are told the committee will decide without you present, and you want the word for the one person in there who will make your case.",
           "setting": "work"
         },
         {
-          "text": "A mentor asks what you actually need from her, and the honest answer is someone who will speak for the work when you are not there to speak for it.",
+          "text": "A mentor asks what you need from her. You want someone who will speak up for your work when you're not there.",
           "setting": "work"
         },
         {
-          "text": "Your grandmother's hospital appointments go badly when she attends alone, and you want the word for the role a family member plays by going with her.",
+          "text": "Your grandmother's hospital visits go badly when she's alone. Name the role of a relative who goes along and speaks up for her.",
           "setting": "life"
         },
         {
@@ -42,11 +42,11 @@
         "The one you actually use every day."
       ],
       "word_distractors": [
-        "elucidate",
         "watch outs",
-        "mass market",
-        "tectonic shift",
-        "buy-in"
+        "deliberate",
+        "balustrade",
+        "perusal",
+        "elucidate"
       ],
       "tags": [
         "business"
@@ -73,7 +73,7 @@
       "example": "I advocated for keeping the evaluation in-house, and knowing what it cost us, I'd make the same call again.",
       "cues": [
         {
-          "text": "In a performance conversation you need a verb for the handful of times you put your own name behind an unpopular position rather than simply agreeing with it.",
+          "text": "In your review, you need a verb for the times you openly argued for an unpopular position under your own name.",
           "setting": "work"
         },
         {
@@ -81,7 +81,7 @@
           "setting": "work"
         },
         {
-          "text": "You are pressing the council to fix a dangerous junction by the school, and it has turned into a campaign rather than a complaint.",
+          "text": "You started by complaining about a dangerous junction by the school. Now you publicly argue for the council to fix it.",
           "setting": "life"
         },
         {
@@ -93,15 +93,15 @@
         "To speak about someone in a way that lowers them, usually with a passing remark.",
         "To make a bad situation worse.",
         "To avoid something on purpose when you could have taken it.",
-        "To make something already written finally make sense by laying out the reasoning.",
+        "To explain a piece of writing by laying out the reasoning behind it.",
         "To turn a structure that only exists in memory into a form you can store or send on."
       ],
       "word_distractors": [
-        "hyperscaler",
-        "contrived",
-        "carte blanche",
-        "frontrunner",
-        "tacit knowledge"
+        "tacit knowledge",
+        "unequivocal",
+        "first principles",
+        "deliberate",
+        "watch outs"
       ],
       "tags": [
         "business"

@@ -20,11 +20,11 @@
       "example": "She's attuned to when a sponsor has gone quiet for political reasons rather than practical ones.",
       "cues": [
         {
-          "text": "You are recommending someone for a client-facing role because they notice when a room has cooled before anybody has said a thing.",
+          "text": "You recommend someone for client work because they pick up a change of mood in the room before anyone says a thing.",
           "setting": "work"
         },
         {
-          "text": "A colleague keeps missing that the sponsor's silences are political rather than practical, and you want to name the quality they are short of without insulting them.",
+          "text": "A colleague misses what a sponsor's silences signal. Which word means picking up such small cues and adjusting to them?",
           "setting": "work"
         },
         {
@@ -32,12 +32,12 @@
           "setting": "life"
         },
         {
-          "text": "Your partner rearranges the day around your mood before you have said anything about it, and you want the word for what they are doing.",
+          "text": "Your partner senses your mood and adjusts the day before you say a thing. You want the word for what they are doing.",
           "setting": "life"
         }
       ],
       "distractors": [
-        "Low in a way that has given up on things getting better.",
+        "Very low and no longer expecting things to get better.",
         "Admitting only one reading, so nobody can take it two ways.",
         "Done quietly so that nobody sees it being done.",
         "Understood by only a small group, because it assumes background that most people lack.",
@@ -45,10 +45,10 @@
       ],
       "word_distractors": [
         "superset",
-        "evergreen",
         "buy-in",
         "institutional knowledge",
-        "carte blanche"
+        "advocate for",
+        "hallmark"
       ],
       "tags": [
         "general"

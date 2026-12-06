@@ -14,19 +14,19 @@
         "to repeat word for word"
       ],
       "definition": "To back a claim with evidence that someone else can check.",
-      "caution": "Asking someone to substantiate a claim shows you doubt it. For a colleague's claim in front of their boss, just ask for the source instead.",
-      "example": "I can substantiate the thirty per cent figure from two quarters of tickets, it is not a vendor number.",
+      "caution": "Asking someone to substantiate a claim shows you doubt it. For a colleague's claim in front of their boss, ask for the source instead.",
+      "example": "I can substantiate the thirty per cent figure with two quarters of our own tickets.",
       "cues": [
         {
-          "text": "A director accepts your recommendation and then asks where the number came from, and you want the verb for supplying that.",
+          "text": "A director asks where your number came from. What formal verb means backing your own claim with evidence others can check?",
           "setting": "work"
         },
         {
-          "text": "You are reviewing a paper whose central claim rests on one unsourced statistic, and you want a polite verb for what the authors still have to do to that claim.",
+          "text": "A paper's main claim rests on one unsourced statistic. What polite, formal verb says what the authors still need to do to that claim?",
           "setting": "work"
         },
         {
-          "text": "A friend repeats a health claim they read online, and you want the verb for what they would need to do with evidence before you believe it.",
+          "text": "A friend repeats a health claim from the internet. What formal verb names what they must do with evidence before you believe it?",
           "setting": "life"
         },
         {
@@ -42,11 +42,11 @@
         "To take an existing figure and adjust it for inflation over time."
       ],
       "word_distractors": [
-        "play it by ear",
-        "bespoke",
-        "tectonic shift",
-        "finesse",
-        "disambiguate"
+        "disambiguate",
+        "lend itself",
+        "stark",
+        "esoteric",
+        "sycophantic"
       ],
       "tags": [
         "general"
@@ -75,7 +75,7 @@
           "setting": "work"
         },
         {
-          "text": "Describing a restaurant to a friend, you want a word for portions that genuinely fill you rather than decorate the plate.",
+          "text": "A restaurant serves big portions that properly fill you up. Describe them with a slightly formal adjective for a large amount.",
           "setting": "life"
         },
         {
@@ -92,10 +92,10 @@
       ],
       "word_distractors": [
         "misfire policy",
-        "long-horizon",
-        "stark",
-        "second order effects",
-        "pick your brain"
+        "finesse",
+        "substrate",
+        "progressive",
+        "esoteric"
       ],
       "tags": [
         "general"

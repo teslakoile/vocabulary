@@ -16,15 +16,15 @@
       "example": "The new team has a broad remit, from data quality to vendor contracts.",
       "cues": [
         {
-          "text": "A steering committee asks about the new team's remit. It reaches into every business unit rather than one specialism, and you want a word for how wide that is.",
+          "text": "A committee asks about the new team's remit. It reaches into every business unit, and you want an adjective for how much it covers.",
           "setting": "work"
         },
         {
-          "text": "A friend asks what a mutual acquaintance is actually good at. She does many things capably rather than one thing brilliantly, and you mean that as praise.",
+          "text": "A friend asks what someone is good at. You praise her skills as covering many areas, and want the adjective for that range.",
           "setting": "life"
         },
         {
-          "text": "You are choosing a film for a group with very different tastes and want a word for something with wide appeal rather than something you personally love.",
+          "text": "You are picking a film for a group with very different tastes. You want an adjective for the kind of appeal that covers them all.",
           "setting": "life"
         }
       ],
@@ -36,11 +36,11 @@
         "Using far more words than the point actually needs, in speech or on the page."
       ],
       "word_distractors": [
+        "reaper",
         "front and center",
-        "inroads",
-        "dogfooding",
-        "lean on",
-        "deliberate"
+        "pedantic",
+        "scaffolding",
+        "inroads"
       ],
       "tags": [
         "general"
@@ -64,15 +64,15 @@
       "example": "We broadly agree with the audit findings, but we would challenge the timeline on the second one.",
       "cues": [
         {
-          "text": "Your sponsor asks whether the other directors are behind the platform plan. Most are, one is not, and you want an honest word without opening that up now.",
+          "text": "Your sponsor asks if the directors back the plan. All but one do. You want an honest adverb for their support without raising that now.",
           "setting": "work"
         },
         {
-          "text": "A director asks for the shape of next year's roadmap. You can give the outline but not the specifics, and you want to signal that as you start.",
+          "text": "Asked about next year's roadmap, you can give the outline but no specifics. You want the adverb you open with to signal that.",
           "setting": "work"
         },
         {
-          "text": "A friend asks whether you liked the book. You did overall, though two chapters dragged.",
+          "text": "A friend asks whether you liked a book. You did overall, though two chapters dragged. What adverb starts your answer?",
           "setting": "life"
         }
       ],
@@ -84,11 +84,11 @@
         "In the order that things happened, starting with the earliest event and ending with the latest."
       ],
       "word_distractors": [
-        "modality",
-        "oriented",
-        "zeitgeist",
-        "superset",
-        "balustrade"
+        "eschew",
+        "enmeshed",
+        "making strides",
+        "surreptitiously",
+        "reaper"
       ],
       "tags": [
         "general"

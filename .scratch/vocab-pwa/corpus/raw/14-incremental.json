@@ -13,20 +13,20 @@
         "getting smaller over time",
         "happening by chance"
       ],
-      "definition": "Proceeding by small additions, each one adding a little to what is already there.",
+      "definition": "Moving forward in small steps, each adding a little to what is already there.",
       "caution": "About how work is delivered it is praise, but about results it means the gains are small. In finance it means the extra amount above the usual baseline.",
-      "example": "The gains are incremental per release, and it is the compounding across two quarters that the case actually rests on.",
+      "example": "Each release only brings incremental gains, but over two quarters they add up to a lot.",
       "cues": [
         {
           "text": "A committee asks how you will de-risk an eighteen-month programme, and your answer is small releases that each stand on their own.",
           "setting": "work"
         },
         {
-          "text": "You are describing model improvements that are real but modest, and you want the honest word for them before somebody else uses it against you.",
+          "text": "Your model's latest improvements are real but small. What honest adjective describes gains that come a little at a time?",
           "setting": "work"
         },
         {
-          "text": "You are explaining how you are learning a language: twenty minutes a night, nothing dramatic.",
+          "text": "You study a language twenty minutes a night and get slightly better each time. Which adjective describes that progress?",
           "setting": "life"
         },
         {
@@ -42,11 +42,11 @@
         "Work that cannot be split up, because none of it is any use until all of it is done."
       ],
       "word_distractors": [
-        "build that muscle",
-        "institutional knowledge",
-        "verbose",
-        "ephemeral",
-        "sandbox"
+        "continuum",
+        "squarely",
+        "hyperscaler",
+        "cognizant",
+        "tectonic shift"
       ],
       "tags": [
         "general"
@@ -65,16 +65,16 @@
         "running on several servers",
         "storing data in one file"
       ],
-      "definition": "Processing only what is new or changed since the last run, not everything again.",
+      "definition": "Handling only the data that is new or has changed since the last run.",
       "caution": "Say what it is measured against, such as the last run or the last backup. An incremental job that misses a change leaves old data behind without any error.",
       "example": "The nightly load is incremental, so it reads only the rows changed since midnight instead of the whole table.",
       "cues": [
         {
-          "text": "Your nightly backup copies only the files that changed since the previous backup instead of everything, and you need the adjective for that kind of backup.",
+          "text": "Your nightly backup copies only the files changed since the last one. Which adjective goes in front of \"backup\"?",
           "setting": "work"
         },
         {
-          "text": "A data pipeline used to reload ten years of history every night, and you rebuild it to pick up only the new rows. What adjective describes the new design?",
+          "text": "A pipeline reloaded ten years of data nightly. You rebuild it to load only the new rows. What adjective describes the new design?",
           "setting": "work"
         },
         {
@@ -90,11 +90,11 @@
         "Run in a safe, sealed area."
       ],
       "word_distractors": [
-        "meat proxy",
+        "entrypoint",
         "semantic layer",
-        "persistence",
-        "rectify",
-        "finesse"
+        "frontrunner",
+        "finesse",
+        "zeitgeist"
       ],
       "tags": [
         "tech"

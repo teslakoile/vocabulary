@@ -17,7 +17,7 @@
       ],
       "definition": "Done on purpose and with thought, rather than by accident.",
       "caution": "About someone else's action it says they chose to do it, which is an accusation. About your own plan it can sound like an excuse for being slow, so say on purpose.",
-      "example": "The gap in the rollout schedule is deliberate, we want a full month of production data before the next region goes live.",
+      "example": "The gap in the schedule is deliberate, because we want a month of production data before the next region goes live.",
       "cues": [
         {
           "text": "A sponsor reads the gap in your roadmap as a slip, and you need to say the pause was chosen rather than accidental.",
@@ -48,11 +48,11 @@
         "Chosen because it was the only option anybody could think of at the time."
       ],
       "word_distractors": [
-        "nontrivial",
-        "unequivocal",
-        "myopic",
+        "contrived",
+        "a few steps removed",
+        "first principles",
         "run it by you",
-        "rectify"
+        "carte blanche"
       ],
       "tags": [
         "general"

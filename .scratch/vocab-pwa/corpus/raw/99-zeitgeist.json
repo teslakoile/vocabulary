@@ -18,7 +18,7 @@
       "example": "The film caught the zeitgeist of 2020, when everyone was working from home and feeling uncertain.",
       "cues": [
         {
-          "text": "A marketing lead says the campaign works because it matches what people are feeling and talking about this year. What borrowed word names that shared mood of the age?",
+          "text": "A marketing lead says a campaign works because it fits this year's public mood. What borrowed word names the mood of an age?",
           "setting": "work"
         },
         {
@@ -26,7 +26,7 @@
           "setting": "life"
         },
         {
-          "text": "A critic says a novel captured how a whole generation was thinking and feeling when it came out. You want the German word for the mood of an age.",
+          "text": "A critic says a novel captured how a whole generation thought and felt. What German word means the mood of an age?",
           "setting": "life"
         }
       ],
@@ -38,11 +38,11 @@
         "A place where everyone can be watched at once."
       ],
       "word_distractors": [
-        "watch outs",
         "esoteric",
         "cognizant",
         "fearless forecast",
-        "exacerbate"
+        "exacerbate",
+        "balustrade"
       ],
       "tags": [
         "general"

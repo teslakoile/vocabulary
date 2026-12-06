@@ -15,10 +15,10 @@
       ],
       "definition": "Advancing in stages, each stage going further than the last.",
       "caution": "About people, policy or values it is heard as political, so say phased or staged there. In tax and pricing it means rates that rise as the amount rises.",
-      "example": "We will do a progressive rollout, one desk this week, the floor next week, and the region only after two clean weeks.",
+      "example": "We'll do a progressive rollout, starting with one desk this week and the whole floor next week.",
       "cues": [
         {
-          "text": "You are proposing to widen a release from one desk to a floor to the whole region, one step at a time, and want the adjective for that shape of rollout.",
+          "text": "Your release goes to one desk, then a floor, then a region, each stage reaching further. What adjective fits the rollout?",
           "setting": "work"
         },
         {
@@ -48,8 +48,8 @@
       "word_distractors": [
         "second order effects",
         "trivial",
-        "nontrivial",
         "ducks in a row",
+        "knee-jerk reaction",
         "myopic"
       ],
       "tags": [

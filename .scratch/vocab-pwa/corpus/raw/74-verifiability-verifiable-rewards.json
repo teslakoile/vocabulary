@@ -15,26 +15,26 @@
       ],
       "definition": "Whether a claim can be checked by someone other than whoever made it.",
       "caution": "People hear it as trustworthy, but a number can be easy to check and still wrong. Promise it only if you can say who checks it and against what.",
-      "example": "Our advantage isn't that the model is right more often, it's the verifiability — every number traces back to a filing.",
+      "example": "Clients like the verifiability, since every number traces back to a filing.",
       "cues": [
         {
-          "text": "A compliance officer asks what makes AI output acceptable inside a regulated process, and your answer is that every figure traces back to a document anyone can open.",
+          "text": "A compliance officer asks why AI output is acceptable. Anyone can check each figure against its source. Name that quality.",
           "setting": "work"
         },
         {
-          "text": "You are arguing for the design that shows its sources over a more accurate but opaque one, because a reader can check each answer for themselves, and you want the noun for that property.",
+          "text": "You favour a design that shows its sources over a more accurate but opaque one. What noun means readers can check it?",
           "setting": "work"
         },
         {
-          "text": "A board member asks why you trust one vendor's numbers more than another's, and the reason is that an outsider can check the first vendor's figures against public filings.",
+          "text": "A board member asks why you trust one vendor's numbers more. An outsider can check them against public filings. Name that strength.",
           "setting": "work"
         },
         {
-          "text": "A friend forwards you a health claim, and you want a word for exactly what it lacks: no way for anyone outside to check it.",
+          "text": "A friend forwards a health claim that no outsider has any way to check. You want the noun for what it lacks.",
           "setting": "life"
         },
         {
-          "text": "You are comparing two second-hand cars, and only one seller's claims about servicing can be checked by you against stamped records.",
+          "text": "You compare two used cars. Only one seller's servicing claims can be checked against stamped records. What do those claims have?",
           "setting": "life"
         }
       ],
@@ -42,15 +42,15 @@
         "The property of work that runs for many steps before anyone can tell whether it worked.",
         "A voluntary group of people who do the same work and meet to trade what they learn.",
         "The words a business actually uses mapped onto the raw tables underneath them.",
-        "Weight and seriousness in how a person carries themselves.",
+        "A serious, calm manner that makes people listen.",
         "To decide as you go, taking your lead from how things develop."
       ],
       "word_distractors": [
-        "harness",
-        "advocate for",
-        "blanket approval",
-        "center of excellence",
-        "mold breaker"
+        "zeitgeist",
+        "contrived",
+        "wordsmith",
+        "sleuthing",
+        "fan-out"
       ],
       "tags": [
         "general"
@@ -70,18 +70,18 @@
       ],
       "definition": "Training signal a machine can check on its own, like a test passing or a proof compiling.",
       "caution": "It only covers tasks with a checkable answer, so do not promise it for memos or judgement calls. Non-technical people may think it means a bonus scheme.",
-      "example": "Coding and maths get verifiable rewards for free. Nothing in our analyst workflow has an answer key like that.",
+      "example": "Coding tasks give us verifiable rewards, because a test can tell the model whether its answer works.",
       "cues": [
         {
-          "text": "You are explaining why the newest models are so strong at code and so weak at the judgement work clients actually pay for, and the difference is whether a machine can mark the answer.",
+          "text": "Models are strong at code and weak at judgement work. You name the training feedback code has, which a machine can mark alone.",
           "setting": "work"
         },
         {
-          "text": "An MD asks what it would take to train a model on your internal process, and your first question is whether anything in it has a checkable right answer.",
+          "text": "An MD asks about training a model on your process. First you ask if any step gives feedback a machine can check.",
           "setting": "work"
         },
         {
-          "text": "In a design session you want the term for the class of training signal that needs no human rater because correctness is mechanical.",
+          "text": "In a design session, you want the term for training signal that needs no human rater, since a machine checks it.",
           "setting": "work"
         },
         {
@@ -90,18 +90,18 @@
         }
       ],
       "distractors": [
-        "The accumulated history an organisation holds about why its systems were built the way they were.",
-        "A voluntary group of people who do the same kind of work and meet to trade what they are learning.",
-        "The one outcome you steer by, held fixed while everything else stays negotiable.",
+        "What people in an organisation remember about why its systems were built the way they were.",
+        "A voluntary group of people who do the same kind of work and meet to share what they learn.",
+        "The one main goal you follow, kept fixed while other plans can still change.",
         "A slice of the market defined by the industry it serves.",
-        "To work over the exact phrasing of something already written."
+        "To change the wording of a draft so that it reads better."
       ],
       "word_distractors": [
         "top brass",
         "run it by you",
         "trivial",
         "heuristic",
-        "dual-write problem"
+        "build that muscle"
       ],
       "tags": [
         "tech"

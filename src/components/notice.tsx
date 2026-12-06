@@ -36,7 +36,7 @@ export function Notice({ tone = 'info', icon: Icon, children, actions, className
         >
           <Icon className="size-4" />
         </span>
-        <div className="pt-1">{children}</div>
+        <div className="min-w-0 pt-1 break-words">{children}</div>
       </div>
       {actions && <div className="flex flex-wrap items-center gap-2 pl-11">{actions}</div>}
     </div>

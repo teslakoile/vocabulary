@@ -19,15 +19,15 @@
       "example": "Fearless forecast: two of the four business units are live by March and the other two slip to the summer.",
       "cues": [
         {
-          "text": "Your MD cuts off the caveats and asks what you actually think will happen to the rollout date, telling you outright that being wrong is fine.",
+          "text": "Your MD cuts off your caveats and asks what rollout date you really expect, saying it's fine to be wrong.",
           "setting": "work"
         },
         {
-          "text": "You are chairing a planning session where every person has hedged for an hour, and you want a phrase that gets a real number out of each of them.",
+          "text": "Everyone in your planning session has hedged for an hour. You want a phrase that gets a bold number from each of them, with no caveats.",
           "setting": "work"
         },
         {
-          "text": "A steering committee asks how many business units will be live by March. You have a number in your head that you would never put in a written plan, and the room is asking for it out loud.",
+          "text": "A committee wants a number for March that you would never put in a written plan. What do you call the bold guess you say aloud?",
           "setting": "work"
         },
         {
@@ -44,10 +44,10 @@
       ],
       "word_distractors": [
         "mass market",
+        "frontrunner",
         "ephemeral",
-        "institutional knowledge",
-        "bolster",
-        "sandbox"
+        "inroads",
+        "broadly"
       ],
       "tags": [
         "general"

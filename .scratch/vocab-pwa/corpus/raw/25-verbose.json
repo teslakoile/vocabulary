@@ -14,8 +14,8 @@
         "full of spelling mistakes"
       ],
       "definition": "Using far more words than the point needs.",
-      "caution": "It criticises the writer and sounds rude about someone's answer in front of others. In engineering, verbose logs simply means detailed logs, so say which meaning you intend.",
-      "example": "It is accurate, but it is verbose. The committee will read the opening paragraph and stop.",
+      "caution": "It criticises the writer, so it sounds rude about someone's answer in front of others. In engineering, verbose logs means detailed logs, so say which you mean.",
+      "example": "It's accurate, but it's so verbose that the committee will stop after the first paragraph.",
       "cues": [
         {
           "text": "A colleague's weekly update runs to four paragraphs where two lines would do, and you are giving them the feedback privately.",
@@ -30,7 +30,7 @@
           "setting": "life"
         },
         {
-          "text": "You gave up on a novel a hundred pages in because every scene took three pages to move an inch.",
+          "text": "You gave up on a novel because every small event took three pages of words to describe.",
           "setting": "life"
         }
       ],
@@ -43,10 +43,10 @@
       ],
       "word_distractors": [
         "wordsmith",
+        "perusal",
         "fan-out",
         "play it by ear",
-        "institutional knowledge",
-        "exacerbate"
+        "trivial"
       ],
       "tags": [
         "general"

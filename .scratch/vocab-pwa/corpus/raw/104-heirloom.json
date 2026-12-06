@@ -1,0 +1,57 @@
+{
+  "id": "e_62c067d6-c2e0-42de-8e71-0808a4585e33",
+  "headword": "heirloom",
+  "senses": [
+    {
+      "term": "heirloom",
+      "accepted": [
+        "heirlooms"
+      ],
+      "gloss": "a valued family keepsake",
+      "gloss_distractors": [
+        "a cheap holiday souvenir",
+        "a bitter family argument",
+        "a rented flat"
+      ],
+      "definition": "A valued object that has been passed down in a family over many years.",
+      "caution": "It suggests age and sentimental value, so calling old software one is a joke. An heirloom tomato is an old variety.",
+      "example": "That ring is a family heirloom, so my sister keeps it at the bank.",
+      "cues": [
+        {
+          "text": "Your grandmother gives you a watch that her father and his mother wore before her. What do you call an object like that?",
+          "setting": "life"
+        },
+        {
+          "text": "A friend drops a plain old teapot and panics, because four generations of the family have used it. What was the teapot?",
+          "setting": "life"
+        },
+        {
+          "text": "A colleague asks about your battered fountain pen. It was your grandfather's, then your mother's. What is it?",
+          "setting": "work"
+        },
+        {
+          "text": "At an auction house, a client keeps back a clock that has gone from parent to child for a century. What do you call it?",
+          "setting": "work"
+        }
+      ],
+      "distractors": [
+        "A new gadget bought as a present for a relative who is about to move very far away from home.",
+        "A legal paper that says who will receive a person's money and property after that person dies.",
+        "A person who will get a title.",
+        "A room for storing old things.",
+        "A painting of a family's founder."
+      ],
+      "word_distractors": [
+        "broadly",
+        "play it by ear",
+        "executive presence",
+        "modality",
+        "disambiguate"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

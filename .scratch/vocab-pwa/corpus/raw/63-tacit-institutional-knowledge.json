@@ -15,14 +15,14 @@
       ],
       "definition": "What someone can do well but cannot fully put into words.",
       "caution": "Use it only for skill that is truly hard to write down. A deployment process is just steps, so calling it tacit sounds like an excuse.",
-      "example": "The runbook covers the steps. What Priya has is tacit - she can tell from the shape of the latency graph that it's the index, not the model.",
+      "example": "Priya can tell from the latency graph that the index is the problem, and that tacit knowledge isn't in any runbook.",
       "cues": [
         {
-          "text": "Your best engineer can tell from the shape of a graph which layer is failing and cannot say how she does it. You are explaining to a director why more documentation will not transfer that.",
+          "text": "Your best engineer can spot the failing layer from a graph but can't say how. You tell a director why more documents won't pass that on.",
           "setting": "work"
         },
         {
-          "text": "A consultant proposes capturing everything the team has in their heads into a wiki, and you want the term for the part that will not survive the transfer.",
+          "text": "A consultant wants to put all the team knows into a wiki. You want the term for the skill that can't be put into words.",
           "setting": "work"
         },
         {
@@ -30,7 +30,7 @@
           "setting": "life"
         },
         {
-          "text": "A friend has driven the same route for two decades and anticipates every junction on it, and you want a word for what they have that a map does not hold.",
+          "text": "A friend has driven one route for twenty years and anticipates every junction without being able to explain how. Name what they have.",
           "setting": "life"
         }
       ],
@@ -39,12 +39,12 @@
         "The most senior people in an organisation, spoken of as a single group.",
         "A rule of thumb that usually works.",
         "An isolated environment where code runs safely.",
-        "Progress won into territory that was closed to you before."
+        "Progress made into an area that you could not get into before."
       ],
       "word_distractors": [
         "top brass",
+        "heirloom",
         "superset",
-        "bespoke",
         "bolster",
         "reaper"
       ],
@@ -66,10 +66,10 @@
       ],
       "definition": "What an organisation knows about its own past and habits but has never written down.",
       "caution": "It is usually an argument for keeping someone, and it can admit you let one person become a risk. It can be written down, so expect to be asked why it has not been.",
-      "example": "When Martin goes we lose the institutional knowledge of why the reconciliation runs at four in the morning, and not one line of it is written down.",
+      "example": "When Martin leaves, we lose the institutional knowledge of why the reconciliation runs at four in the morning.",
       "cues": [
         {
-          "text": "A colleague who has been here since before the merger retires in March, and nobody else can say why half the exceptions in the billing system exist.",
+          "text": "A colleague from before the merger retires in March, and only they know why half the billing exceptions exist. What leaves with them?",
           "setting": "work"
         },
         {
@@ -77,7 +77,7 @@
           "setting": "work"
         },
         {
-          "text": "You are making the case for a proper handover budget, and the thing at risk is history held in people's heads rather than any skill you could hire for.",
+          "text": "You want a handover budget because the company's history lives only in people's heads. Name what is at risk.",
           "setting": "work"
         },
         {
@@ -89,15 +89,15 @@
         "A basic building block a platform hands you and expects you to compose with.",
         "The one outcome you steer by while everything else stays negotiable.",
         "A structure where everyone can be watched at any moment and nobody knows when.",
-        "One of the handful of cloud providers operating at a size where compute is effectively unlimited.",
+        "One of the few cloud providers so large that its computing power seems to have no limit.",
         "A voluntary group of people who do the same kind of work and meet to trade what they know."
       ],
       "word_distractors": [
         "contrived",
         "knee-jerk reaction",
-        "flywheel effect",
         "cognizant",
-        "gravitas"
+        "gravitas",
+        "nontrivial"
       ],
       "tags": [
         "business"

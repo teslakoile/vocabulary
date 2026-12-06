@@ -25,7 +25,7 @@
           "setting": "work"
         },
         {
-          "text": "A sponsor asks which supplier is likely to win while the scoring is still open, and you want a word that reports a position without announcing a decision.",
+          "text": "Scoring is still open and a sponsor asks which supplier is likely to win. You want a word for that supplier that announces no decision.",
           "setting": "work"
         },
         {
@@ -45,11 +45,11 @@
         "The most senior people in an organisation."
       ],
       "word_distractors": [
-        "advocate",
-        "broadly",
-        "failure mode",
-        "eschew",
-        "continuum"
+        "continuum",
+        "elucidate",
+        "verbose",
+        "frontier",
+        "top brass"
       ],
       "tags": [
         "business"

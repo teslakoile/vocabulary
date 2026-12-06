@@ -12,6 +12,7 @@
  * with no network, so the client holds the whole corpus and decides what to
  * show next; this Worker moves data and settles the schedule.
  */
+import { findSame, type ExistingEntry } from '../shared/dedup';
 import { applyGrade } from '../shared/scheduler';
 import { sendPush, type PushSubscriptionJson } from './push';
 import { CARD_TYPES, type Card, type Entry, type Grade, type PullResponse, type ReviewEvent, type Sense } from '../shared/types';
@@ -407,7 +408,46 @@ async function submitEvents(request: Request, env: Env): Promise<Response> {
   return json({ accepted: events.length, replayed: seen.size, schedules });
 }
 
-/** Capture. A new word goes in bare and stays out of review until it has senses. */
+/** Every word in the bank, archived ones too, with only what matching needs. */
+async function existingEntries(env: Env): Promise<ExistingEntry[]> {
+  const [entryRows, senseRows] = await Promise.all([
+    env.DB.prepare('SELECT id, headword, status, archived_at FROM entries').all<
+      Pick<EntryRow, 'id' | 'headword' | 'status' | 'archived_at'>
+    >(),
+    env.DB.prepare('SELECT entry_id, term, accepted, gloss FROM senses ORDER BY entry_id, position').all<
+      Pick<SenseRow, 'entry_id' | 'term' | 'accepted' | 'gloss'>
+    >(),
+  ]);
+
+  const entries = new Map<string, ExistingEntry>(
+    entryRows.results.map((row) => [
+      row.id,
+      {
+        id: row.id,
+        headword: row.headword,
+        status: (row.status as Entry['status']) ?? 'bare',
+        archived_at: row.archived_at,
+        senses: [],
+      },
+    ])
+  );
+  for (const row of senseRows.results) {
+    entries.get(row.entry_id)?.senses.push({
+      term: row.term,
+      accepted: parseJson<string[]>(row.accepted, []),
+      gloss: row.gloss ?? '',
+    });
+  }
+  return [...entries.values()];
+}
+
+/**
+ * Capture. A new word goes in bare and stays out of review until it has senses.
+ *
+ * A word already in the bank is not added again: the answer is 409 with the
+ * entry that has it. The app checks its cache while you type, and this catches
+ * what a stale cache or another device would let through.
+ */
 async function createEntry(request: Request, env: Env): Promise<Response> {
   const body = (await request.json().catch(() => null)) as {
     headword?: string;
@@ -416,6 +456,9 @@ async function createEntry(request: Request, env: Env): Promise<Response> {
   } | null;
   const headword = body?.headword?.trim();
   if (!headword) return json({ error: 'headword required' }, 400);
+
+  const [duplicate] = findSame(headword, await existingEntries(env));
+  if (duplicate) return json({ error: 'duplicate', entry: duplicate.entry }, 409);
 
   const now = new Date().toISOString();
   const id = `e_${crypto.randomUUID()}`;

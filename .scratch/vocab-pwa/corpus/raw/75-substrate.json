@@ -12,15 +12,15 @@
         "a backup copy of the data"
       ],
       "definition": "The base layer that other systems are built on and depend on.",
-      "caution": "It sounds grand and claims other systems really depend on it, which people can check. Used about another team's product, it can make their work sound minor.",
-      "example": "Identity and audit are substrate. Nobody should be building either of them per product.",
+      "caution": "It sounds grand and claims that other systems depend on the thing, so check that they do. About another team's product, it can make their work sound minor.",
+      "example": "Identity and audit are substrate, so no product team should build its own.",
       "cues": [
         {
-          "text": "You are arguing that authentication and logging get built once as a base that every product team builds on top of, and you want the technical word for that base.",
+          "text": "You want authentication and logging built once as a base for every product. What is the technical word for that base?",
           "setting": "work"
         },
         {
-          "text": "A director asks what the platform team actually delivers, and you want a word for the layer everything else simply assumes is there.",
+          "text": "A director asks what the platform team delivers. You want a word for the base layer everything else takes for granted.",
           "setting": "work"
         },
         {
@@ -28,7 +28,7 @@
           "setting": "work"
         },
         {
-          "text": "Talking with a friend about how much of daily life is built on the electricity grid, you want a word for a base that everything else depends on and nobody notices.",
+          "text": "Daily life is built on the electricity grid. You want a word for a base that everything depends on and nobody notices.",
           "setting": "life"
         },
         {
@@ -37,18 +37,18 @@
         }
       ],
       "distractors": [
-        "A voluntary group of people doing the same work who meet to trade what they learn.",
-        "Temporary structure that holds work up until the real thing can stand on its own.",
-        "A number or a call given straight, with all the caveats stripped out of it.",
+        "A voluntary group of people doing the same work who meet to share what they learn.",
+        "A temporary support that is removed once the real system works by itself.",
+        "A direct prediction given with no warnings or conditions attached to it.",
         "To avoid something deliberately and on principle.",
-        "Low in a way that has given up on things improving."
+        "Very sad, with no hope that things will get better."
       ],
       "word_distractors": [
         "esoteric",
         "mold breaker",
         "harness",
-        "broad",
-        "squarely"
+        "lend itself",
+        "mass market"
       ],
       "tags": [
         "tech"

@@ -16,11 +16,11 @@
         "to move data between two servers"
       ],
       "definition": "To replace a running part without stopping the system around it.",
-      "caution": "It promises no downtime, and people will hold you to that. Said about a person, it treats people as interchangeable, which sounds cold in front of their manager.",
+      "caution": "It promises no downtime, and people will expect that. Said about a person, it treats them as replaceable, which sounds cold in front of their manager.",
       "example": "The provider sits behind an interface, so we can hot-swap the model without the application knowing.",
       "cues": [
         {
-          "text": "You are arguing the vendor contract is not a lock-in risk, because the provider sits behind an interface and can be exchanged without the application noticing.",
+          "text": "You say there is no vendor lock-in because the provider can be replaced while the application keeps running.",
           "setting": "work"
         },
         {
@@ -28,7 +28,7 @@
           "setting": "work"
         },
         {
-          "text": "A sponsor asks what happens if the API you depend on doubles its price, and the answer is that you can replace the provider while the application keeps running.",
+          "text": "A sponsor asks what happens if your API provider doubles its price. You can replace it while the application keeps running.",
           "setting": "work"
         },
         {
@@ -38,17 +38,17 @@
       ],
       "distractors": [
         "To turn a structure that only exists in memory into bytes that can be stored or sent.",
-        "To make something deliberately hard to understand so the plain version stays hidden.",
+        "To make something hard to understand on purpose so that other people cannot follow it.",
         "An isolated environment where something runs without being able to affect anything real.",
         "To put right something that was wrong.",
-        "Low in a way that has given up on things improving."
+        "Very sad, with no hope that things will get better."
       ],
       "word_distractors": [
-        "long-horizon",
-        "substantiate",
-        "second order effects",
-        "stark",
-        "zeitgeist"
+        "zeitgeist",
+        "build that muscle",
+        "gravitas",
+        "dual-write problem",
+        "elucidate"
       ],
       "tags": [
         "tech"

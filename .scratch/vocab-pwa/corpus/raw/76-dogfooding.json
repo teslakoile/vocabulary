@@ -20,35 +20,35 @@
       "example": "We're not putting the assistant on anyone's desk until we've been dogfooding it for a month ourselves.",
       "cues": [
         {
-          "text": "You are arguing the team should run its own weekly reporting on the platform it wants to sell internally, before anyone outside is asked to touch it.",
+          "text": "You argue your team should do its own weekly reporting on its new platform before asking anyone else to use it.",
           "setting": "work"
         },
         {
-          "text": "A sponsor asks how you will find the rough edges before a client does, and the answer is that your own team will do its real work on the product first.",
+          "text": "A sponsor asks how you will find bugs before clients do. Your own team will do its real work on the product first.",
           "setting": "work"
         },
         {
-          "text": "Someone proposes a launch date and you want the phrase for the month of real internal use you want in front of it.",
+          "text": "Someone proposes a launch date. You want a month of real use by your own staff first. What do you call that?",
           "setting": "work"
         },
         {
-          "text": "You are explaining why one team's tool has an unusually good workflow: they live inside it every single day.",
+          "text": "You explain that one team's tool works unusually well because the team uses it for real work every day.",
           "setting": "work"
         }
       ],
       "distractors": [
         "A loop in which each turn makes the next one easier, so the whole thing speeds up.",
-        "The accumulated history one organisation holds about why it works the way it does.",
+        "What an organisation knows about its own past and habits but has never written down.",
         "A slice of the market defined by the industry it serves.",
-        "Weight and seriousness in how a person carries themselves.",
+        "A serious, calm manner that makes people listen.",
         "To make a bad situation worse."
       ],
       "word_distractors": [
+        "progressive",
         "modality",
+        "oriented",
         "fearless forecast",
-        "first principles",
-        "heuristic",
-        "north star"
+        "front and center"
       ],
       "tags": [
         "tech"

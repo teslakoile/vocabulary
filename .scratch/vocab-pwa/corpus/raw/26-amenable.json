@@ -18,7 +18,7 @@
       "example": "The MD was amenable to a phased rollout, though I want to be clear that nothing is signed.",
       "cues": [
         {
-          "text": "You sounded out a director in the corridor about moving the deadline and they did not push back. You are reporting that to your team without overstating what you have.",
+          "text": "A director didn't object when you raised moving the deadline. What formal adjective tells your team she is open to it but hasn't agreed?",
           "setting": "work"
         },
         {
@@ -45,8 +45,8 @@
         "center of excellence",
         "lay of the land",
         "deliberate",
-        "sycophantic",
-        "esoteric"
+        "perusal",
+        "sycophantic"
       ],
       "tags": [
         "general"
@@ -66,10 +66,10 @@
       ],
       "definition": "Suited to being handled in a particular way, such as by automation or a simple model.",
       "caution": "Say which method it suits, such as automation, because the word alone leaves that open.",
-      "example": "The invoice data is regular enough to be amenable to a simple rules engine, so we do not need a model here.",
+      "example": "The invoice data is so regular that it's amenable to a simple rules engine.",
       "cues": [
         {
-          "text": "A dataset turns out to be clean and regular enough that a simple model handles it, and you are explaining in review why nothing more elaborate is needed.",
+          "text": "A dataset is clean enough for a simple model. In review, what formal adjective says the problem is well suited to that method?",
           "setting": "work"
         },
         {
@@ -77,7 +77,7 @@
           "setting": "work"
         },
         {
-          "text": "A friend asks whether their overgrown garden is a job that power tools and one weekend can handle, and you want a formal adjective for a job that suits that approach.",
+          "text": "A friend's overgrown garden can be handled with power tools in a weekend. What formal adjective says the job suits that approach?",
           "setting": "life"
         }
       ],
@@ -92,8 +92,8 @@
         "mass market",
         "center of excellence",
         "esoteric",
-        "hyperscaler",
-        "race condition"
+        "north star",
+        "knee-jerk reaction"
       ],
       "tags": [
         "general"

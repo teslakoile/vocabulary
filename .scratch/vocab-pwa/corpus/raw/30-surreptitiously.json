@@ -14,8 +14,8 @@
         "in front of everyone"
       ],
       "definition": "Done quietly so that nobody sees it happening.",
-      "caution": "It suggests hiding on purpose, so about a colleague it reads as an accusation, and about a system it suggests a security problem. It is safest used lightly about yourself.",
-      "example": "Nobody signed anything off. A team had been surreptitiously pointing production traffic at the new index for a month.",
+      "caution": "It means something was hidden on purpose, so it sounds like an accusation about a colleague or a security flaw in a system. It is safest used lightly about yourself.",
+      "example": "It turns out one team had been surreptitiously sending live traffic to the new index for a month.",
       "cues": [
         {
           "text": "You checked the football score under the table during your niece's school play.",
@@ -26,11 +26,11 @@
           "setting": "life"
         },
         {
-          "text": "Someone at the next table is clearly photographing the menu prices and clearly does not want to be seen doing it.",
+          "text": "Someone at the next table is photographing the menu prices while trying hard not to be seen.",
           "setting": "life"
         },
         {
-          "text": "You want to describe how a team kept an old system quietly running long after it was declared dead, and you are choosing how hard to make that land.",
+          "text": "A team kept an old system running after it was officially retired, hoping nobody would notice. Which formal adverb fits?",
           "setting": "work"
         }
       ],
@@ -42,11 +42,11 @@
         "Present in scattered, isolated places rather than across the whole."
       ],
       "word_distractors": [
-        "buy-in",
-        "esoteric",
-        "daily driver",
-        "vertical",
-        "persist"
+        "hallmark",
+        "center of excellence",
+        "superset",
+        "ephemeral",
+        "incremental"
       ],
       "tags": [
         "general"

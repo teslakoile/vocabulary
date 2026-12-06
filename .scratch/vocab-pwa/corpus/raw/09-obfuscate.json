@@ -18,11 +18,11 @@
       "example": "Their per-token pricing obfuscates the real cost, so I have rebuilt it as one number per thousand queries.",
       "cues": [
         {
-          "text": "A vendor's pricing page looks designed so that you cannot work out what you would actually pay, and you want the word that says the confusion is the point.",
+          "text": "A vendor's pricing page seems designed so you can't work out what you'd pay. What verb says they are confusing you on purpose?",
           "setting": "work"
         },
         {
-          "text": "In a review you want to name what a paper is doing when it buries a bad number under three layers of terminology.",
+          "text": "A paper hides a bad number behind layers of jargon so readers will miss it. What verb names what the authors are doing?",
           "setting": "work"
         },
         {
@@ -46,11 +46,11 @@
         "To translate a technical answer into business terms."
       ],
       "word_distractors": [
-        "frontier",
         "dogfooding",
-        "gravitas",
         "hot-swap",
-        "reaper"
+        "fearless forecast",
+        "institutional knowledge",
+        "semantic layer"
       ],
       "tags": [
         "general"

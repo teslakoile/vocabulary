@@ -16,10 +16,10 @@
       ],
       "definition": "Praising or agreeing too much in order to win favor.",
       "caution": "A strong word that accuses someone of insincerity. For an AI model it is a standard term for agreeing with the user even when they are wrong.",
-      "example": "The model was sycophantic: it called my plan brilliant even though it had an obvious flaw.",
+      "example": "The model was sycophantic and called my plan brilliant even though it had an obvious flaw.",
       "cues": [
         {
-          "text": "An AI assistant tells you your flawed plan is excellent, then changes its answer the moment you push back. What adjective describes that behavior?",
+          "text": "An AI calls your flawed plan excellent, then changes its answer when you push back. What adjective describes that?",
           "setting": "work"
         },
         {

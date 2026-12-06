@@ -25,15 +25,15 @@
       "example": "You've done two of these migrations. Could I pick your brain for twenty minutes before we commit to a design?",
       "cues": [
         {
-          "text": "A colleague has already done two migrations like the one you are starting, and you want half an hour of informal conversation rather than a document from them.",
+          "text": "A colleague has done two migrations like yours. You want half an hour of informal chat to learn what they know.",
           "setting": "work"
         },
         {
-          "text": "You are messaging someone in another department whose experience you need, and you want a phrase that makes the request sound small and easy to accept.",
+          "text": "You message a colleague elsewhere whose experience you need. You want a casual phrase that makes asking for advice sound easy to accept.",
           "setting": "work"
         },
         {
-          "text": "A friend of a friend has renovated a flat like yours and you want an hour of their time and, more usefully, their mistakes.",
+          "text": "A friend of a friend renovated a flat like yours. You want an hour to hear what they learned, especially from their mistakes.",
           "setting": "life"
         },
         {
@@ -45,7 +45,7 @@
         "To make something deliberately hard to follow.",
         "To put right something that was wrong.",
         "To rework the exact phrasing of a draft without changing what it says.",
-        "To dig patiently through records for something nobody hid but nobody wrote up either.",
+        "To search patiently through old records for facts that nobody ever wrote down.",
         "To back a claim with evidence that somebody other than you can go and check it."
       ],
       "word_distractors": [
@@ -53,7 +53,7 @@
         "substantiate",
         "squarely",
         "sponsorship",
-        "frontier"
+        "pedantic"
       ],
       "tags": [
         "general"

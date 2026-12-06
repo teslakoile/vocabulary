@@ -13,22 +13,22 @@
       ],
       "definition": "Made specially for one customer or one case, rather than bought ready-made.",
       "caution": "It flatters when you sell to a client, but in a design review it means costly and hard to maintain. Calling a colleague's system bespoke is a criticism.",
-      "example": "Every one of those dashboards is bespoke, which is exactly why nobody can maintain them.",
+      "example": "Every one of those dashboards is bespoke, so nobody can maintain them all.",
       "cues": [
         {
           "text": "You are explaining to a sponsor why cost per client is not coming down: nothing built so far can be reused for the next one.",
           "setting": "work"
         },
         {
-          "text": "A client asks whether they get something built for them specifically or the same thing everyone else gets, and you want the flattering word for the first.",
+          "text": "A client asks if their product is made just for them or is the same as everyone's. You want the flattering word for the first.",
           "setting": "work"
         },
         {
-          "text": "In an architecture review you want to name the pattern where six teams have each built their own one-off version of the same thing.",
+          "text": "In an architecture review, six teams have each built a one-off version of the same thing. You want an adjective for work like that.",
           "setting": "work"
         },
         {
-          "text": "A friend had a suit made to his measurements rather than bought off the rack, and you are describing the difference to someone.",
+          "text": "A friend had a suit made to his measurements instead of buying one off the rack. How do you describe it?",
           "setting": "life"
         },
         {
@@ -40,15 +40,15 @@
         "Advancing in stages, with each stage going further than the one that came before it.",
         "Safe to run more than once, because the second run leaves things exactly as the first did.",
         "Big enough to matter, said of an amount, a change, or a piece of work.",
-        "Low in a way that has given up on improving.",
+        "Very sad and no longer hoping for anything better.",
         "The current edge of what these systems can do."
       ],
       "word_distractors": [
-        "broad",
         "asymmetric",
         "wordsmith",
-        "tectonic shift",
-        "tacit knowledge"
+        "first order effects",
+        "a few steps removed",
+        "sandbox"
       ],
       "tags": [
         "general"

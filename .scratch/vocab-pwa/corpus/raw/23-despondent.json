@@ -14,27 +14,27 @@
         "angry and ready to argue"
       ],
       "definition": "Very sad and without hope that things will get better.",
-      "caution": "It describes deep hopelessness, so use it with care about a named colleague. After one setback people are disappointed, and despondent will make others worry about them.",
-      "example": "I would not say the team is despondent, but a third slipped date has taken something out of them.",
+      "caution": "It means deep hopelessness, so be careful using it about a named colleague. After one setback say disappointed, because despondent will make others worry.",
+      "example": "After the third missed date, some of the team are starting to sound despondent.",
       "cues": [
         {
           "text": "A friend has failed the same exam twice and has stopped talking about a third attempt. Someone asks how they are doing.",
           "setting": "life"
         },
         {
-          "text": "Your sister's dog died a fortnight ago and she has not been out of the house since. A neighbour asks after her and sad is too small a word.",
+          "text": "Two weeks after her dog died, your sister won't leave home and feels things won't get better. Which adjective fits her?",
           "setting": "life"
         },
         {
-          "text": "You are describing the week after a rejection, when nothing seemed worth beginning.",
+          "text": "After a rejection, you spent a week low and without hope, and nothing seemed worth starting. Name that state with an adjective.",
           "setting": "life"
         },
         {
-          "text": "In a private one-to-one you need to tell your manager what a year of cancelled projects has done to one person's outlook.",
+          "text": "You tell your manager privately that after a year of cancelled projects, a teammate is unhappy and has lost hope. Which adjective fits?",
           "setting": "work"
         },
         {
-          "text": "A character in the novel you are reading has stopped expecting anything to change, and you are explaining the book to someone.",
+          "text": "A character in your novel is deeply unhappy and no longer expects anything to improve. You tell a friend he is what?",
           "setting": "life"
         }
       ],
@@ -46,11 +46,11 @@
         "Done on purpose and after thought, rather than by accident or by drift."
       ],
       "word_distractors": [
-        "fan-out",
         "continuum",
         "entrypoint",
         "adversarial",
-        "obfuscate"
+        "obfuscate",
+        "hallmark"
       ],
       "tags": [
         "general"

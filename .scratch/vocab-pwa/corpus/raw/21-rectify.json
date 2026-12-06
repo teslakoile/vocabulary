@@ -15,7 +15,7 @@
       ],
       "definition": "To put right something that went wrong, such as an error or an unmet obligation.",
       "caution": "It admits that something was wrong. Use it in audit replies and complaints, and say update or change for normal work.",
-      "example": "The retention setting was wrong on two buckets, we rectified it on Tuesday and the evidence is on the ticket.",
+      "example": "We rectified the wrong retention setting on Tuesday, and the proof is on the ticket.",
       "cues": [
         {
           "text": "An audit finds a control was misconfigured for three months, and your written reply has to promise to put it right.",
@@ -34,7 +34,7 @@
           "setting": "life"
         },
         {
-          "text": "You gave a friend advice resting on an assumption that turned out to be wrong, and you want to set it straight properly.",
+          "text": "Your advice to a friend rested on a wrong assumption. What formal verb means putting that mistake right?",
           "setting": "life"
         }
       ],
@@ -47,10 +47,10 @@
       ],
       "word_distractors": [
         "sleuthing",
+        "balustrade",
+        "harness",
         "community of practice",
-        "dogfooding",
-        "superset",
-        "play it by ear"
+        "dogfooding"
       ],
       "tags": [
         "general"

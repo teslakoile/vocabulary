@@ -20,11 +20,11 @@
       "example": "The agent state has to be serialized before it goes on the queue, and half of these objects have no clean way to do that.",
       "cues": [
         {
-          "text": "An object holding your agent's working state needs to go onto a message queue, and you are explaining what has to happen to it before it can.",
+          "text": "Your agent's state object has to go on a message queue. You want the programming verb for turning it into bytes first.",
           "setting": "work"
         },
         {
-          "text": "Two services written in different languages need to exchange the same structure, and you want the verb for turning it into bytes that the other side can read back.",
+          "text": "Two services in different languages share a data structure. You want the verb for turning it into bytes the other side can read back.",
           "setting": "work"
         },
         {
@@ -37,14 +37,14 @@
         "To split one request into many branches that run at the same time.",
         "To avoid something deliberately and on principle.",
         "A kind of input or output a system works in, such as text, images, audio, or video.",
-        "To make something deliberately hard to understand so the plain version stays hidden."
+        "To make something deliberately hard to understand, so that readers miss the point."
       ],
       "word_distractors": [
+        "scaffolding",
         "diaspora",
         "incremental",
         "superset",
-        "in pockets",
-        "verifiability"
+        "in pockets"
       ],
       "tags": [
         "tech"
