@@ -16,26 +16,26 @@
       ],
       "definition": "To strengthen something that is already there but is not strong enough on its own.",
       "caution": "It admits the thing is weak now, so use it only when you mean that. Use it for things such as an argument, savings, or confidence, and not for machines or deadlines.",
-      "example": "The numbers are directionally right, but one more independent source would bolster them before this goes to the board.",
+      "example": "These numbers look right, but a second source would bolster them before they go to the board.",
       "cues": [
         {
-          "text": "Your recommendation rests entirely on a single vendor's figures, and you are proposing a second, independent source so it survives scrutiny.",
+          "text": "Your recommendation relies on one vendor's figures, so you propose a second source to prop up the thin case. Which verb fits?",
           "setting": "work"
         },
         {
-          "text": "In a review a junior colleague makes a correct point that lands weakly, and you want to put your own evidence behind it without taking the point over.",
+          "text": "A junior colleague makes a good point weakly. You want the verb for adding your evidence to make it stronger without taking it over.",
           "setting": "work"
         },
         {
-          "text": "A friend's visa application is complete but unconvincing on its own, and you are suggesting a letter from their employer go in alongside it.",
+          "text": "A friend's visa application is complete but weak on its own. You suggest an employer's letter to shore it up. Another verb for that?",
           "setting": "life"
         },
         {
-          "text": "Your savings would just about cover six months without work, and your partner asks what you plan to do about the margin before you resign.",
+          "text": "Your savings barely cover six months without work. Before resigning, you plan to add to them. What verb means firming up that cushion?",
           "setting": "life"
         },
         {
-          "text": "A nervous friend had shaky confidence, and running the speech past three people the night before made it stronger. You want the verb for what the practice did to it.",
+          "text": "A nervous friend's shaky confidence grew stronger after she practised her speech on three people. What verb says what that did to it?",
           "setting": "life"
         }
       ],
@@ -47,11 +47,11 @@
         "To put right something that was wrong, such as an error, an imbalance, or a debt you owe."
       ],
       "word_distractors": [
+        "meat proxy",
         "progressive",
+        "gravitas",
         "oriented",
-        "making strides",
-        "scaffolding",
-        "idempotent"
+        "pick your brain"
       ],
       "tags": [
         "general"

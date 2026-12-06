@@ -13,20 +13,20 @@
         "a strong objection to a plan",
         "a list of project costs"
       ],
-      "definition": "Genuine agreement from the people whose help you need, not just their signature.",
+      "definition": "Real support for a plan from the people whose help you need to make it work.",
       "caution": "Only claim it when people truly agree, because a signature alone does not count. Saying you need to get it from your own team can sound like you plan to push them.",
-      "example": "We have the funding, what we do not have is buy-in from the two teams who would have to change how they release.",
+      "example": "We have the funding, but we still need buy-in from the two teams who'd have to change how they release.",
       "cues": [
         {
           "text": "The steering committee has approved your programme, but the two delivery leads whose work it changes still think it is a mistake.",
           "setting": "work"
         },
         {
-          "text": "You are explaining to a sponsor why a technically finished rollout has stalled: the people whose process it changes were never really with you.",
+          "text": "A finished rollout has stalled because the people it affects never truly believed in it. What business term names what you failed to win?",
           "setting": "work"
         },
         {
-          "text": "Writing a plan, you need a word for the thing a signature on its own does not give you.",
+          "text": "In a plan, you want the informal hyphenated word for people's real support, beyond a signed approval.",
           "setting": "work"
         },
         {
@@ -46,11 +46,11 @@
         "The quiet compliance of a team that has stopped arguing but has not changed its mind."
       ],
       "word_distractors": [
-        "contrived",
-        "sandbox",
-        "squarely",
-        "elucidate",
-        "panopticon"
+        "serialize",
+        "evergreen",
+        "harness",
+        "eschew",
+        "long-horizon"
       ],
       "tags": [
         "business"

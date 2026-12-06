@@ -20,7 +20,7 @@
       "example": "We've made real inroads with the risk function, but nobody there is signing anything this quarter.",
       "cues": [
         {
-          "text": "A sponsor asks how the push into the private markets business is going. Two teams out of eleven are using the platform, and you want a word that is honestly partial.",
+          "text": "A sponsor asks about the push into private markets. Two of eleven teams use the platform. You want a plural noun for that early progress.",
           "setting": "work"
         },
         {
@@ -32,7 +32,7 @@
           "setting": "work"
         },
         {
-          "text": "A fear of water shut you out of swimming for years and you have begun to get somewhere with it. A friend asks how it is going, and you want a word for early, partial progress into something that was closed to you.",
+          "text": "Fear kept you out of swimming for years. Now you're getting somewhere. Name that early, partial progress into something once closed to you.",
           "setting": "life"
         },
         {
@@ -42,8 +42,8 @@
       ],
       "distractors": [
         "Permission given once and in advance to cover a whole class of later decisions.",
-        "The preparation done in advance of a moment where any gap would cost you dearly.",
-        "Real agreement from the people whose cooperation the work needs, not just their nods.",
+        "The preparation done ahead of time so that nothing is missing when it counts.",
+        "Real agreement from the people whose help you need before the work can go ahead.",
         "A rule of thumb that is quick and usually good enough.",
         "To avoid something on principle when you could have taken it."
       ],

@@ -15,36 +15,36 @@
         "to ask for advice"
       ],
       "definition": "To speak of someone or something in a way that quietly lowers how others see it.",
-      "caution": "Saying you do not want to disparage someone tells people you are about to. Calling honest criticism disparagement is a way to dodge it, and people notice.",
-      "example": "I'm not trying to disparage the previous team — they were solving a different problem with a fifth of the budget.",
+      "caution": "If you say you do not want to disparage someone, people expect you to. Calling fair criticism disparagement looks like dodging it.",
+      "example": "I don't want to disparage the previous team, since they had a different problem and a fifth of the budget.",
       "cues": [
         {
           "text": "You want to criticise a decision without it sounding like you are running down the people who made it.",
           "setting": "work"
         },
         {
-          "text": "A friend keeps making small remarks that quietly diminish his partner's job, and you are describing the pattern to someone else.",
+          "text": "A friend keeps making small remarks that make his partner's job sound unimportant. What verb is that?",
           "setting": "life"
         },
         {
-          "text": "A relative constantly talks down the town you moved to, and you want a precise word for what he is doing rather than just calling him rude.",
+          "text": "A relative keeps talking down the town you moved to. You want a more precise word than rude for what he is doing.",
           "setting": "life"
         },
         {
-          "text": "You are reading a review that never quite attacks the book but leaves it smaller than it found it.",
+          "text": "A review never openly attacks a book, yet its remarks make readers think less of it. What verb fits?",
           "setting": "life"
         },
         {
-          "text": "Someone asks why you left a group chat, and the honest answer is the constant belittling of one member.",
+          "text": "You left a group chat because people kept belittling one member. You want a more formal word for that.",
           "setting": "life"
         }
       ],
       "distractors": [
-        "To make something already said finally make sense by laying the reasoning out in order.",
+        "To explain something that was already said by laying out the reasoning behind it in order.",
         "To back a claim with evidence that somebody else is able to check for themselves.",
         "To turn an object in memory into bytes that can be stored or sent.",
         "To avoid something deliberately and on principle.",
-        "To rely on someone to carry part of the weight."
+        "To rely on someone to help with part of your work."
       ],
       "word_distractors": [
         "play it by ear",

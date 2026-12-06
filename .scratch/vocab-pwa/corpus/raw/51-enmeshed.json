@@ -17,22 +17,22 @@
       ],
       "definition": "Tangled up with something so tightly that the two can no longer act separately.",
       "caution": "It comes from family therapy and says a relationship is unhealthy. For systems that simply depend on each other, say tightly coupled.",
-      "example": "Support and engineering aren't collaborating, they're enmeshed - neither one can plan a quarter without the other in the room.",
+      "example": "Support and engineering are so enmeshed that neither can plan a quarter without the other.",
       "cues": [
         {
-          "text": "You are describing a friend whose life has folded so completely into their partner's that they no longer seem to hold separate opinions about anything.",
+          "text": "A friend's life is so wrapped up in their partner's that they no longer seem to have any opinions of their own.",
           "setting": "life"
         },
         {
-          "text": "A cousin's business and their marriage have grown into each other to the point that neither can be sorted out without the other, and you want one word that is honest about the trouble in it.",
+          "text": "A cousin's business and marriage have grown into each other so far that neither can be fixed alone. You want a word saying it is unhealthy.",
           "setting": "life"
         },
         {
-          "text": "Two teams can no longer plan a quarter, hire or ship without the other in the room, and you want a word that signals this has gone past healthy collaboration.",
+          "text": "Two teams can't plan, hire or ship without each other. You want a word saying this has gone past healthy collaboration.",
           "setting": "work"
         },
         {
-          "text": "You are writing about a supplier relationship where your processes and theirs have grown together so far that leaving would mean rebuilding the business, and you need something stronger than dependent.",
+          "text": "Your processes and a supplier's have grown so closely together that leaving means rebuilding. You need a word stronger than dependent.",
           "setting": "work"
         }
       ],
@@ -44,11 +44,11 @@
         "A people scattered from a homeland who keep a tie to it, and the fact of that scattering."
       ],
       "word_distractors": [
-        "zeitgeist",
-        "verifiable rewards",
-        "surreptitiously",
-        "first order effects",
-        "incremental"
+        "unequivocal",
+        "frontier",
+        "flywheel effect",
+        "vertical",
+        "hallmark"
       ],
       "tags": [
         "general"

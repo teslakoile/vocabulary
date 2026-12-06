@@ -16,15 +16,15 @@
       "example": "The difference between the two quarters was stark, so the decision was easy.",
       "cues": [
         {
-          "text": "Last year's revenue and this year's sit side by side on one slide, and the gap is impossible to miss. You want the adjective for a difference that blunt.",
+          "text": "One slide shows last year's revenue beside this year's. The gap is harsh and impossible to miss. What adjective fits it?",
           "setting": "work"
         },
         {
-          "text": "A risk report gives its warning with no cushioning at all, and the numbers are laid out bluntly. What adjective describes that kind of warning?",
+          "text": "A risk report gives its warning bluntly, with nothing to soften it. What adjective describes that warning?",
           "setting": "work"
         },
         {
-          "text": "A winter landscape of bare trees and grey sky, with no colour or softness in it. What adjective do you reach for?",
+          "text": "A winter view is all bare trees and grey sky, with no colour or softness. What adjective describes it?",
           "setting": "life"
         }
       ],
@@ -36,11 +36,11 @@
         "Hard to understand because it uses terms that few people know."
       ],
       "word_distractors": [
-        "modality",
         "surreptitiously",
         "verbose",
         "bespoke",
-        "primitive"
+        "primitive",
+        "lean on"
       ],
       "tags": [
         "general"

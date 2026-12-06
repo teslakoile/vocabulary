@@ -13,24 +13,24 @@
         "a list of approved suppliers",
         "a test run before launch"
       ],
-      "definition": "A specific way a system goes wrong, rather than the fact that it might.",
-      "caution": "It invites a list, so raising failure modes without naming any makes you sound worried. About a person, it is friendly among peers but cold said to their boss or behind their back.",
-      "example": "The failure mode I care about isn't a wrong answer, it's a confident wrong answer that nobody checks.",
+      "definition": "A particular way in which a system can break or give wrong results.",
+      "caution": "If you mention failure modes, name some, or you just sound worried. About a person, it is friendly among peers but cold to their boss or behind their back.",
+      "example": "The failure mode that worries me is a confident wrong answer that nobody checks.",
       "cues": [
         {
-          "text": "A sponsor asks whether the agent is safe to deploy, and you want to talk about the specific ways it goes wrong rather than quote him a percentage.",
+          "text": "A sponsor asks if the agent is safe to deploy. You want the term for each specific way it can go wrong.",
           "setting": "work"
         },
         {
-          "text": "In a design review you want the team to enumerate the particular shapes of breakage instead of saying the whole thing is risky.",
+          "text": "In a design review, someone calls the whole thing risky. You ask the team to list each particular way it could break.",
           "setting": "work"
         },
         {
-          "text": "You are writing a post-incident memo and need a term for the one recurring pattern sitting behind three separate outages.",
+          "text": "In a post-incident memo, you need a term for the one way of breaking that caused three separate outages.",
           "setting": "work"
         },
         {
-          "text": "A friend always argues the same way when he is tired, and you want a term for that repeating pattern of going wrong.",
+          "text": "A friend's arguments always go wrong in the same way when he is tired. You want an engineer's term for that.",
           "setting": "life"
         },
         {
@@ -39,18 +39,18 @@
         }
       ],
       "distractors": [
-        "A basic building block a platform hands you and expects you to compose with.",
-        "The accumulated history one organisation holds about why it does things its way.",
-        "An isolated environment where something can run without touching anything real.",
+        "A basic building block a platform gives you to build bigger things out of.",
+        "What an organisation knows about its own past but has never written down.",
+        "An isolated place to run something where it cannot affect anything real.",
         "To put right something that was wrong.",
         "Open to something without having agreed to it yet."
       ],
       "word_distractors": [
         "north star",
-        "knee-jerk reaction",
-        "cognizant",
         "idempotent",
-        "verbose"
+        "verbose",
+        "ersatz",
+        "heuristic"
       ],
       "tags": [
         "tech"

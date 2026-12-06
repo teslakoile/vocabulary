@@ -16,11 +16,11 @@
         "limiting how many requests arrive"
       ],
       "definition": "The splitting of one request into many parallel calls that must all come back.",
-      "caution": "In messaging systems it means one message sent to many readers, so say which you mean. People also hear a cost multiplier, so bring the numbers.",
-      "example": "One question fans out to eight tool calls, so a thousand users an hour is not a thousand requests an hour.",
+      "caution": "In messaging systems it means one message sent to many readers, so say which you mean. People will also expect higher costs, so bring the numbers.",
+      "example": "One question fans out to eight tool calls, so a thousand questions means eight thousand calls.",
       "cues": [
         {
-          "text": "An architect asks why a single user question costs so much to serve, and the answer is the number of parallel calls each one triggers.",
+          "text": "An architect asks why one user question costs so much to serve. Each one triggers many parallel calls.",
           "setting": "work"
         },
         {
@@ -28,27 +28,27 @@
           "setting": "work"
         },
         {
-          "text": "A sponsor asks why the inference bill grew much faster than the user count, and the answer is that each user request now splits into dozens of parallel model calls.",
+          "text": "A sponsor asks why the inference bill grew much faster than the user count. Each request now splits into dozens of parallel model calls.",
           "setting": "work"
         },
         {
-          "text": "In a review you want the term for the multiplier between one incoming request and the downstream calls it sets off.",
+          "text": "In a review, you want the term for how one incoming request turns into many downstream calls.",
           "setting": "work"
         }
       ],
       "distractors": [
         "The property of a step that leaves things the same however many times it is run.",
-        "Temporary structure that holds the work up until the real thing can stand on its own.",
-        "To write something down where it will outlive whatever process made it.",
+        "A temporary support that holds a system up and is removed once it works on its own.",
+        "To save data somewhere it will still exist after the program stops.",
         "The most senior people in a firm, spoken of as one group.",
         "Understood by only a small group of insiders."
       ],
       "word_distractors": [
         "long-horizon",
         "gravitas",
+        "pedantic",
         "inroads",
-        "ducks in a row",
-        "contrived"
+        "capricious"
       ],
       "tags": [
         "tech"

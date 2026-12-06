@@ -20,7 +20,7 @@
       "example": "Two watch outs before we start: the data refresh lands mid-demo, and Legal has not seen the retention wording yet.",
       "cues": [
         {
-          "text": "You are opening a steering committee update and want to flag two things likely to trip the group up, short of raising them as formal risks.",
+          "text": "You open a committee update by flagging two likely problems, short of formal risks. What informal two-word plural names them?",
           "setting": "work"
         },
         {
@@ -46,9 +46,9 @@
       "word_distractors": [
         "balustrade",
         "contrived",
-        "persistence",
-        "inroads",
-        "dogfooding"
+        "serialize",
+        "primitive",
+        "persistence"
       ],
       "tags": [
         "general"

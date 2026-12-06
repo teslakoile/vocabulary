@@ -13,10 +13,10 @@
       ],
       "definition": "Understood by only a small group, because it assumes background that most people lack.",
       "caution": "Calling a colleague's specialism esoteric can sound as though you think it does not matter. Use it for knowledge few people have, and say hard or technical when you mean that.",
-      "example": "Put the evaluation methodology in an appendix. It is esoteric for this audience and we will lose them in two slides.",
+      "example": "The evaluation method is too esoteric for this audience, so let's move it to an appendix.",
       "cues": [
         {
-          "text": "A friend's hobby has its own vocabulary and a worldwide forum of about two hundred people, and you are describing it to someone at a party.",
+          "text": "A friend's hobby has its own jargon that only about two hundred insiders worldwide understand. What adjective describes it?",
           "setting": "life"
         },
         {
@@ -39,16 +39,16 @@
       "distractors": [
         "So small or so easy that it does not deserve the time it would take to discuss it.",
         "Harder or bigger than the person asking has assumed.",
-        "Made deliberately hard to follow so that the plain version stays out of reach.",
+        "Written to be hard to follow on purpose, so that readers cannot find the facts.",
         "What someone can do but cannot fully explain, such as judgement, feel, or a sense of fit.",
         "The accumulated history one organisation holds about why its own systems were built that way."
       ],
       "word_distractors": [
-        "making strides",
-        "trivial",
-        "surreptitiously",
-        "unequivocal",
-        "north star"
+        "in pockets",
+        "panopticon",
+        "community of practice",
+        "ersatz",
+        "broad"
       ],
       "tags": [
         "general"

@@ -22,15 +22,15 @@
       "example": "The team is making strides on the migration: two of the five services are already live.",
       "cues": [
         {
-          "text": "At a status update you tell your director that the team has moved noticeably ahead on the migration this quarter. You want the idiom, built on a word for long steps, that says the progress is real.",
+          "text": "You tell your director the migration moved well ahead this quarter. Which idiom for clear progress uses a word for long steps?",
           "setting": "work"
         },
         {
-          "text": "A colleague asks how the new hire is doing, and you say she is improving quickly and visibly in her first month. What idiom, built on a word for long steps, do you use?",
+          "text": "Your new hire is improving fast in her first month. Using an idiom with a word for long steps, you say she is doing what?",
           "setting": "work"
         },
         {
-          "text": "Your friend has been learning Spanish for six months and can now hold a real conversation. You want the idiom, built on a word for long steps, that praises how far she has come.",
+          "text": "After six months of Spanish, your friend can hold a conversation. Praise her progress with the idiom about long steps.",
           "setting": "life"
         }
       ],
@@ -44,9 +44,9 @@
       "word_distractors": [
         "persist",
         "top brass",
-        "elucidate",
-        "serialize",
-        "lean on"
+        "capricious",
+        "buy-in",
+        "diaspora"
       ],
       "tags": [
         "general"

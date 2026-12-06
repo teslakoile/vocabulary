@@ -15,22 +15,22 @@
       ],
       "definition": "A kind of input or output a system works in, such as text, images, audio or video.",
       "caution": "In AI talk it means a type of data, such as text or images. Avoid it where 'format' or 'channel' would do, because it sounds inflated and other fields read it differently.",
-      "example": "The hard part isn't the volume, it's that the filings arrive in three modalities and only one of them is clean text.",
+      "example": "The filings come in three modalities, and only one of them is clean text.",
       "cues": [
         {
-          "text": "A sponsor asks why letting the assistant accept voice is not a small change. You want the term for the kind of input, so you can say the pipeline handles exactly one of them today.",
+          "text": "Adding voice input is a big change because the pipeline handles only text. You want the term for a kind of input such as voice or text.",
           "setting": "work"
         },
         {
-          "text": "You are writing an evaluation plan and need one heading that covers text, images and audio together as a single category of thing.",
+          "text": "Your evaluation plan needs one heading, in AI terms, for the category that text, images and audio each belong to.",
           "setting": "work"
         },
         {
-          "text": "A colleague argues the product should answer in speech as well as on screen. You want one word for what they are proposing to add, rather than a list.",
+          "text": "A colleague wants the product to answer in speech as well as text. Name what speech and text each are, as types of output.",
           "setting": "work"
         },
         {
-          "text": "You are explaining to your father why his phone can now answer a question about a photograph as well as a typed question, and you want the word for those different kinds of input.",
+          "text": "Your father's phone now answers questions about photos as well as typed ones. You want the technical word for each kind of input.",
           "setting": "life"
         }
       ],
@@ -38,15 +38,15 @@
         "A rule of thumb that gets you a good enough answer quickly.",
         "The place where raw tables and columns are mapped onto words the business uses.",
         "Temporary structure that holds work up until the real thing can stand on its own.",
-        "One of the handful of cloud providers running compute and storage at planetary scale.",
+        "One of the few cloud providers that runs computing and storage on a worldwide scale.",
         "A people scattered from a homeland who keep a tie to it, and that scattering itself."
       ],
       "word_distractors": [
-        "superset",
-        "hyperscaler",
         "attuned",
-        "nontrivial",
-        "buy-in"
+        "buy-in",
+        "institutional knowledge",
+        "sleuthing",
+        "deliberate"
       ],
       "tags": [
         "tech"

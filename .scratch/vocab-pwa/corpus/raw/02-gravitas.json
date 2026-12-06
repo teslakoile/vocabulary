@@ -16,23 +16,23 @@
       "example": "He took the audit question with real gravitas, which is why the board stopped pushing on it.",
       "cues": [
         {
-          "text": "A new director takes a hostile question from the board without flinching, and you want the word for what made the room settle.",
+          "text": "A new director answers a hostile board question in a calm, serious way that wins respect. You want the one-word noun for that quality.",
           "setting": "work"
         },
         {
-          "text": "You are telling a colleague why a senior audience did not take her recommendation seriously, and it was not the content.",
+          "text": "Senior people ignored a colleague's sound advice because her manner seemed too light. What did she lack, in one formal word?",
           "setting": "work"
         },
         {
-          "text": "A sponsor says the technically strongest candidate on the shortlist comes across as lightweight in front of the board, and asks you to name what is missing.",
+          "text": "A sponsor says the best technical candidate comes across as lightweight in front of the board. Name the missing quality in one word.",
           "setting": "work"
         },
         {
-          "text": "A friend describes a wedding speech given by someone whose bearing made the whole room go quiet.",
+          "text": "A wedding speaker's serious, steady manner made the whole room go quiet and listen. Which noun describes what he had?",
           "setting": "life"
         },
         {
-          "text": "Watching an actor play a judge, you want the word for the weight he carries that the younger cast do not.",
+          "text": "An actor playing a judge has a serious, weighty manner that the younger actors lack. What is the word for it?",
           "setting": "life"
         }
       ],
@@ -44,11 +44,11 @@
         "A speaking style that fills a room with energy and gets people excited about a plan."
       ],
       "word_distractors": [
-        "advocate for",
-        "primitive",
-        "by and large",
+        "heirloom",
         "dogfooding",
-        "top brass"
+        "second order effects",
+        "meat proxy",
+        "sleuthing"
       ],
       "tags": [
         "business"

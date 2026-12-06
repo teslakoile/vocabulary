@@ -15,14 +15,14 @@
       ],
       "definition": "Permission given once in advance to cover a whole class of decisions.",
       "caution": "Claim it only if you are sure, because people will check and there are usually conditions.",
-      "example": "We do not have blanket approval for production data, it is per use case, and the last one took three weeks.",
+      "example": "We don't have blanket approval for production data, so each new use needs its own sign-off.",
       "cues": [
         {
           "text": "A team believes one sign-off last quarter covers every future use of customer data, and you need the phrase for what they think they have.",
           "setting": "work"
         },
         {
-          "text": "You are drafting a governance note and need the phrase for a single sign-off that covers a whole class of decisions, so none of them needs a case-by-case review.",
+          "text": "In a governance note, you need the phrase for a single sign-off that covers a whole class of decisions, with no case-by-case review.",
           "setting": "work"
         },
         {
@@ -38,11 +38,11 @@
         "A standing instruction to stop work the moment a particular threshold is crossed."
       ],
       "word_distractors": [
+        "capricious",
         "race condition",
-        "entrypoint",
+        "fearless forecast",
         "tacit knowledge",
-        "heuristic",
-        "asymmetric"
+        "heuristic"
       ],
       "tags": [
         "business"
@@ -60,7 +60,7 @@
         "a one-off exception",
         "strict limits on spending"
       ],
-      "definition": "Full freedom to act as you judge best, usually approval given in advance for everything.",
+      "definition": "Complete freedom to act however you think best, with approval given ahead of time.",
       "caution": "Said about yourself it sounds boastful, and about others it suggests nobody is checking their work. Use it when the freedom really is complete.",
       "example": "The new CTO gave the platform team carte blanche on tooling for the first year.",
       "cues": [
@@ -86,9 +86,9 @@
       ],
       "word_distractors": [
         "lend itself",
+        "watch outs",
+        "daily driver",
         "by and large",
-        "broad",
-        "substantial",
         "lean on"
       ],
       "tags": [

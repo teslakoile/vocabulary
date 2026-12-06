@@ -20,19 +20,19 @@
       "example": "The recommendation is agreed. Give me an hour to wordsmith it before it goes to the committee.",
       "cues": [
         {
-          "text": "Your manager has approved what the memo argues but the sentences are clumsy. You want to offer to fix how it reads without reopening the argument.",
+          "text": "Your manager agrees with the memo, but the sentences are clumsy. You offer to fix how it reads without reopening the argument.",
           "setting": "work"
         },
         {
-          "text": "In a review, a colleague keeps proposing small changes to how a paragraph reads while the actual decision is still unresolved, and you want a name for what the meeting has turned into.",
+          "text": "The decision is still open, but the review keeps tweaking how one paragraph reads. Name the activity the meeting has turned into.",
           "setting": "work"
         },
         {
-          "text": "You are helping a friend tighten a wedding speech. The content is entirely theirs and you are only working on how each line lands.",
+          "text": "You help a friend with a wedding speech. The ideas stay theirs and you only improve how each line is worded.",
           "setting": "life"
         },
         {
-          "text": "You have drafted a difficult message to a family member and want to spend twenty minutes on exactly how each sentence reads before you send it.",
+          "text": "You drafted a hard message to a relative and want twenty minutes on exactly how each sentence reads before sending it.",
           "setting": "life"
         }
       ],
@@ -41,14 +41,14 @@
         "To make a bad situation worse than it already was.",
         "To turn a structure held in memory into a form that can be stored or sent.",
         "To use your own product for real work before you ask anyone else to use it.",
-        "To speak about someone in a way that quietly lowers them."
+        "To talk about someone in a way that makes others think less of them."
       ],
       "word_distractors": [
         "first order effects",
-        "play it by ear",
-        "dual-write problem",
-        "knee-jerk reaction",
-        "making strides"
+        "top brass",
+        "making strides",
+        "idempotent",
+        "diaspora"
       ],
       "tags": [
         "general"

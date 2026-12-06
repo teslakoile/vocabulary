@@ -16,11 +16,11 @@
         "how long old data is kept"
       ],
       "definition": "A rule for what a scheduler does when a job's planned start time was missed.",
-      "caution": "Used with schedulers such as Quartz or APScheduler. It covers runs that were skipped, not runs that started and then failed.",
+      "caution": "In schedulers such as Quartz or APScheduler, it covers skipped runs only. Runs that started and then failed need separate handling.",
       "example": "Our misfire policy runs a missed job once as soon as the scheduler is back and skips the rest.",
       "cues": [
         {
-          "text": "The scheduler was down over a weekend and missed three nightly jobs. You configure whether to run them all on restart, run one, or skip them, and you need the name of that setting.",
+          "text": "A weekend outage made the scheduler miss three nightly jobs. What setting decides whether to run all, one or none?",
           "setting": "work"
         },
         {
@@ -28,7 +28,7 @@
           "setting": "work"
         },
         {
-          "text": "A reviewer asks whether a report due at midnight should run late or be dropped if the cluster was down at that moment. You want the term for the setting that decides.",
+          "text": "A reviewer asks if a midnight report should run late or be dropped when the cluster was down. What is that setting called?",
           "setting": "work"
         }
       ],
@@ -40,11 +40,11 @@
         "A record of every change made to a job."
       ],
       "word_distractors": [
-        "lean on",
-        "frontier",
-        "meat proxy",
-        "inroads",
-        "disambiguate"
+        "ersatz",
+        "disambiguate",
+        "nontrivial",
+        "hyperscaler",
+        "tacit knowledge"
       ],
       "tags": [
         "tech"

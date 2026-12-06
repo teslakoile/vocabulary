@@ -15,42 +15,42 @@
       ],
       "definition": "A huge, lasting change in the basic conditions of a field or market.",
       "caution": "Use it only for large, lasting change. Senior readers distrust it, because people often use it for ordinary news.",
-      "example": "The interesting thing isn't this quarter's numbers, it's the tectonic shift in what clients now assume we'll automate.",
+      "example": "There's been a tectonic shift in what clients expect us to automate.",
       "cues": [
         {
-          "text": "You are opening a board update and want to frame three years of movement in client expectations as structural rather than a trend.",
+          "text": "In a board update, you want to say that three years of change in client expectations are huge and permanent.",
           "setting": "work"
         },
         {
-          "text": "A sponsor keeps reacting to competitor announcements and you want to redirect him to the slower change underneath them.",
+          "text": "A sponsor reacts to every competitor announcement. You want him to watch the slow, huge change underneath them.",
           "setting": "work"
         },
         {
-          "text": "You are writing a strategy memo about how the collapsing cost of inference has changed what is worth building at all.",
+          "text": "Your strategy memo says cheap inference has changed for good what is worth building. Name a change that big.",
           "setting": "work"
         },
         {
-          "text": "A friend's industry has changed so much since he trained for it that the job is not the same job, and you want a word for that scale of change.",
+          "text": "A friend's industry has changed so much since he trained that the job is unrecognisable. What do you call that?",
           "setting": "life"
         },
         {
-          "text": "You are describing to family how the city has changed over a decade, and you mean a deep, permanent change in what the place is, far bigger than a few new shops.",
+          "text": "You tell family the city has been through a deep, permanent change in a decade, far bigger than a few new shops.",
           "setting": "life"
         }
       ],
       "distractors": [
-        "Proceeding by small additions, each one small enough to stand and be judged on its own.",
-        "The one outcome a team steers by, held fixed while everything else stays negotiable.",
+        "Done in small additions, each one small enough to be checked on its own.",
+        "The one main goal a team follows, kept fixed while all other plans can still change.",
         "A rig that exercises a system from outside to see how it behaves under conditions you pick.",
         "Using far more words than the point needs.",
         "Aware of something and visibly taking it into account."
       ],
       "word_distractors": [
         "hot-swap",
-        "first principles",
-        "build that muscle",
         "by and large",
-        "progressive"
+        "eschew",
+        "progressive",
+        "executive presence"
       ],
       "tags": [
         "general"

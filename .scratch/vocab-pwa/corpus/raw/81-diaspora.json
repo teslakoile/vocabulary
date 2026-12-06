@@ -15,14 +15,14 @@
       ],
       "definition": "A people scattered far from a homeland they still keep ties to.",
       "caution": "Using it loosely, for ex-colleagues or team alumni, sounds careless to people whose families are part of one. For former staff, say alumni network.",
-      "example": "The growth story there is remittances — money moving back through the diaspora — not domestic demand.",
+      "example": "A lot of the country's growth comes from money that its diaspora sends home.",
       "cues": [
         {
           "text": "A friend describes a wedding where everyone's parents left the same country decades ago and almost nobody has been back.",
           "setting": "life"
         },
         {
-          "text": "You are explaining why one neighbourhood has three bakeries selling the same bread: thousands of families from one small region settled abroad and kept their ties to it, and you want the word for those scattered people.",
+          "text": "Three local bakeries sell one region's bread. What word names its people, scattered abroad but still tied to home?",
           "setting": "life"
         },
         {
@@ -30,23 +30,23 @@
           "setting": "life"
         },
         {
-          "text": "You are explaining to a colleague that a country's economy runs largely on money sent home, and you want the word for its millions of people living overseas as a group.",
+          "text": "A country's economy runs largely on money sent home. What word names its millions of people living overseas, as a group?",
           "setting": "work"
         }
       ],
       "distractors": [
         "The property of work that runs for many steps before anyone can tell if it worked.",
-        "A funded, staffed team that concentrates a scarce capability in one place.",
+        "A funded, staffed team that keeps a rare skill together in one place.",
         "A rule of thumb that gets a good enough answer quickly.",
         "Using far more words than the point needs.",
         "To make a bad situation worse."
       ],
       "word_distractors": [
-        "broad",
-        "progressive",
+        "heirloom",
         "adversarial",
-        "community of practice",
-        "attuned"
+        "blanket approval",
+        "balustrade",
+        "verifiable rewards"
       ],
       "tags": [
         "general"

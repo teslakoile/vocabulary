@@ -20,19 +20,19 @@
       "example": "The core platform stays horizontal. We only build vertical-specific pieces where the regulator forces us to.",
       "cues": [
         {
-          "text": "An MD asks how you plan to expand next year. The answer is one sector at a time rather than one capability at a time, and you need the word for those market slices.",
+          "text": "You plan to expand one sector at a time, banking then health. An MD asks for the strategy-deck word for each of those market slices.",
           "setting": "work"
         },
         {
-          "text": "A sponsor wants to know why the healthcare build costs twice what the banking one did, and you need the term for the thing that makes them effectively different products.",
+          "text": "The healthcare and banking builds are nearly separate products. What business term covers each of those slices of the market?",
           "setting": "work"
         },
         {
-          "text": "You are writing a strategy note that separates what every client gets from what only insurers get, and you need a heading for the second category.",
+          "text": "Your note separates features for all clients from those for one market slice, such as insurers. You need the business word for the slice.",
           "setting": "work"
         },
         {
-          "text": "In a pipeline review someone asks why the same demo lands with logistics clients and falls flat with asset managers. You want the word for the split that explains it.",
+          "text": "The same demo wins logistics clients and fails with asset managers. You want the business word for these separate market slices.",
           "setting": "work"
         }
       ],
@@ -45,9 +45,9 @@
       ],
       "word_distractors": [
         "unequivocal",
-        "deliberate",
+        "perusal",
         "verifiability",
-        "entrypoint",
+        "carte blanche",
         "diaspora"
       ],
       "tags": [

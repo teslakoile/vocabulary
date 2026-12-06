@@ -1,0 +1,109 @@
+{
+  "id": "e_b6933edb-7efb-4a66-aa3f-41d31b6cc4de",
+  "headword": "patter-matching",
+  "senses": [
+    {
+      "term": "pattern-matching",
+      "accepted": [
+        "pattern matching"
+      ],
+      "gloss": "judging by similar past cases",
+      "gloss_distractors": [
+        "waiting for much more evidence",
+        "guessing at random",
+        "asking for a vote"
+      ],
+      "definition": "Judging a new situation by how much it looks like ones you have seen before.",
+      "caution": "It can mean useful experience or a lazy shortcut. About someone's hiring or investing, it suggests bias.",
+      "example": "I think we're pattern-matching to last year's outage, but these logs look different.",
+      "cues": [
+        {
+          "text": "An investor rejects a founder in two minutes because the pitch looks like one that failed before. What two-word -ing term fits?",
+          "setting": "work"
+        },
+        {
+          "text": "An engineer blames the database for a slow page at once, because it was the cause last time. Name the habit with a two-word -ing term.",
+          "setting": "work"
+        },
+        {
+          "text": "A recruiter favours people who remind them of past star hires. What two-word -ing term describes how they judge?",
+          "setting": "work"
+        },
+        {
+          "text": "A nurse friend spots an illness at a glance after seeing hundreds like it. What two-word -ing term names what she is doing?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "Working out an answer from basic facts alone, without looking at how anyone else has done it.",
+        "Collecting every opinion in a group and then going with whichever one most of the people hold.",
+        "Putting off a choice until later.",
+        "Copying a rival's price.",
+        "Testing one idea at a time."
+      ],
+      "word_distractors": [
+        "elucidate",
+        "superset",
+        "continuum",
+        "entrypoint",
+        "persistence"
+      ],
+      "tags": [
+        "business"
+      ],
+      "prompt_version": 4
+    },
+    {
+      "term": "pattern-matching (software)",
+      "accepted": [
+        "pattern-matching",
+        "pattern matching"
+      ],
+      "gloss": "checking data against a shape",
+      "gloss_distractors": [
+        "copying files to another server",
+        "sorting records by date",
+        "encrypting a password"
+      ],
+      "definition": "Checking whether data fits a given shape, and often pulling out its parts.",
+      "caution": "It covers regular expressions and the match feature in some languages, so say which you mean.",
+      "example": "We use pattern-matching to pull the order number out of each support email.",
+      "cues": [
+        {
+          "text": "A script finds every line in a log that is shaped like a phone number. What two-word -ing technique is it using?",
+          "setting": "work"
+        },
+        {
+          "text": "A language feature lets you branch on the shape of a value and unpack its fields. What two-word -ing term names it?",
+          "setting": "work"
+        },
+        {
+          "text": "A mail filter spots invoice numbers by testing text against a regular expression. What is the general two-word -ing term?",
+          "setting": "work"
+        },
+        {
+          "text": "A photo app picks out every file whose name is shaped like a date. What two-word -ing technique is it using?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "Putting a list of records in order by comparing two of them at a time until none are out of place.",
+        "Making data smaller by swapping the parts that repeat for short codes that stand in for them.",
+        "Saving results for later use.",
+        "Splitting work across machines.",
+        "Hiding data from other users."
+      ],
+      "word_distractors": [
+        "hyperscaler",
+        "race condition",
+        "surreptitiously",
+        "incremental",
+        "mass market"
+      ],
+      "tags": [
+        "tech"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

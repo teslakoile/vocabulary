@@ -16,15 +16,15 @@
       "example": "We ran an adversarial review, where one engineer's only job was to find holes in the plan.",
       "cues": [
         {
-          "text": "You want a red-team style test where one group's only goal is to find the inputs that make your model fail. What adjective describes that kind of testing?",
+          "text": "You want red-team testing, where one group only hunts for inputs that break your model. What adjective describes it?",
           "setting": "work"
         },
         {
-          "text": "Two models are trained against each other, one making fakes and the other trying to catch them. You name the kind of setup in the paper.",
+          "text": "Two models are trained against each other, one making fakes and one catching them. What adjective names this setup?",
           "setting": "work"
         },
         {
-          "text": "A courtroom system pits two sides against each other so the truth comes out of the clash. What adjective names that kind of system?",
+          "text": "In some courts, two sides argue against each other to bring out the truth. What adjective names that kind of system?",
           "setting": "life"
         }
       ],
@@ -37,10 +37,10 @@
       ],
       "word_distractors": [
         "second order effects",
-        "unequivocal",
-        "advocate",
-        "eschew",
-        "advocate for"
+        "executive presence",
+        "in pockets",
+        "tacit knowledge",
+        "sandbox"
       ],
       "tags": [
         "general",

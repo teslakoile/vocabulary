@@ -17,22 +17,22 @@
       ],
       "definition": "To deliberately avoid something you could have chosen, usually on principle.",
       "caution": "It is a written word and sounds stiff when spoken. It also suggests a principle, so if the real reason was budget or timing, say 'chose not to use'.",
-      "example": "The paper eschews benchmark scores entirely and reports only task completion, which is either brave or very convenient.",
+      "example": "The authors eschew benchmark scores and report only whether each task got done.",
       "cues": [
         {
-          "text": "You are writing about a research group that left benchmark numbers out of a paper on purpose, and you want a verb that makes clear it was a choice rather than an oversight.",
+          "text": "A research group left benchmark numbers out of its paper on purpose. You want a formal verb showing it was a deliberate choice.",
           "setting": "work"
         },
         {
-          "text": "In an architecture note you want to record that the team turned down managed services as a matter of principle, not because of what they cost.",
+          "text": "Your architecture note records that the team avoids managed services as a matter of principle. You want a formal verb for that.",
           "setting": "work"
         },
         {
-          "text": "A friend has given up social media entirely and it is a stance rather than a lapse. You are writing about them and want the verb that honours the difference.",
+          "text": "A friend has given up social media as a matter of principle. You are writing about it and want a literary verb.",
           "setting": "life"
         },
         {
-          "text": "You are describing a novelist who refuses to write any dialogue at all, and you want a word that treats the refusal as deliberate craft.",
+          "text": "A novelist avoids all dialogue as a matter of style. You want a bookish verb that treats this as a chosen principle.",
           "setting": "life"
         }
       ],
@@ -46,9 +46,9 @@
       "word_distractors": [
         "exacerbate",
         "despondent",
+        "broad",
         "sycophantic",
-        "zeitgeist",
-        "lend itself"
+        "zeitgeist"
       ],
       "tags": [
         "general"

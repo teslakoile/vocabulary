@@ -14,19 +14,19 @@
         "a finished software product"
       ],
       "definition": "A basic building block a platform gives you to build bigger things out of.",
-      "caution": "Outside technical rooms people hear the everyday meaning, crude or backward, so it can insult a team's tools. Among engineers it claims the piece is the right size to build on.",
+      "caution": "Non-engineers hear crude or backward, so it can insult a team's tools. Among engineers it claims the piece is the right size to build on.",
       "example": "Give the teams three primitives, retrieval, evaluation and identity, and let them assemble the workflow they actually need.",
       "cues": [
         {
-          "text": "You are arguing against shipping ten finished workflows and for shipping a few small pieces that teams combine themselves, and you need the word for those pieces.",
+          "text": "Instead of ten finished workflows, you want to ship a few basic pieces teams combine themselves. What do engineers call the pieces?",
           "setting": "work"
         },
         {
-          "text": "A platform review asks what your team actually offers everyone else, and the honest answer is four small capabilities that everything else is assembled from.",
+          "text": "A review asks what your platform team offers. The answer is four basic capabilities that everything else is assembled from.",
           "setting": "work"
         },
         {
-          "text": "A colleague proposes one API call that authenticates, retrieves and logs, and you want to argue for three separate things a team can combine as they like.",
+          "text": "A colleague wants one API call to authenticate, retrieve and log. You argue for three basic units teams combine. Name such a unit.",
           "setting": "work"
         }
       ],
@@ -38,11 +38,11 @@
         "Temporary structure that holds work up until the real thing can stand on its own."
       ],
       "word_distractors": [
-        "lay of the land",
-        "carte blanche",
-        "elucidate",
         "reaper",
-        "persist"
+        "persist",
+        "race condition",
+        "adversarial",
+        "broad"
       ],
       "tags": [
         "tech"

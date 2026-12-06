@@ -16,7 +16,7 @@
       ],
       "definition": "All the preparation done in advance, so nothing is missing when the moment comes.",
       "caution": "It is informal and friendly between peers, but telling someone senior to get theirs in a row says they are disorganised. In writing, name the actual preparation.",
-      "example": "Before this goes to the committee let us get our ducks in a row on the cost model and the security sign-off.",
+      "example": "Before this goes to the committee, let's get our ducks in a row on costs and security sign-off.",
       "cues": [
         {
           "text": "Two weeks before a board paper you want to tell your team informally that every approval, number and sign-off has to be settled first.",
@@ -43,11 +43,11 @@
         "The single person whose approval is needed before anything else is allowed to move."
       ],
       "word_distractors": [
-        "ephemeral",
         "semantic layer",
-        "diaspora",
-        "fan-out",
-        "blanket approval"
+        "persist",
+        "advocate",
+        "obfuscate",
+        "despondent"
       ],
       "tags": [
         "general"

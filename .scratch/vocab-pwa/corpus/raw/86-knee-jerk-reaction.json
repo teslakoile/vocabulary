@@ -16,7 +16,7 @@
       ],
       "definition": "An instant response made without thinking, often driven by habit or strong feeling.",
       "caution": "It says the response was not thought through. About your own first response it sounds honest, but about someone else's it can sound dismissive.",
-      "example": "Banning all AI tools after one leak was a knee-jerk reaction, so let us look at what actually went wrong.",
+      "example": "Banning all AI tools after one leak was a knee-jerk reaction, so let's look at what actually went wrong.",
       "cues": [
         {
           "text": "After one bad customer review, a director wants to rewrite the whole sign-up flow by Friday, and you ask the team to wait for more data.",
@@ -43,11 +43,11 @@
         "A change agreed by every team that it affects, after they have all had time to read it and comment."
       ],
       "word_distractors": [
-        "race condition",
-        "cognizant",
+        "contrived",
         "frontier",
-        "stark",
-        "flywheel effect"
+        "mold breaker",
+        "zeitgeist",
+        "heirloom"
       ],
       "tags": [
         "general"

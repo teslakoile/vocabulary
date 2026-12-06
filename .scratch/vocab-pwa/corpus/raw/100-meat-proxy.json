@@ -19,15 +19,15 @@
       "example": "The agent cannot sign for the delivery, so I am its meat proxy for the afternoon.",
       "cues": [
         {
-          "text": "An AI agent has planned a whole task but cannot open a physical lockbox, so it asks you to go and do it. You joke about the role you are playing for the agent.",
+          "text": "An AI agent can't open a physical lockbox, so it asks you to do it. What two-word slang name do you jokingly give your role?",
           "setting": "work"
         },
         {
-          "text": "In a demo, a coworker types whatever the model tells them to type, clicks where it says to click, and reports back what happens. What informal two-word name describes their role?",
+          "text": "In a demo, a coworker types and clicks exactly as the AI tells them, then reports back. What two-word slang names their role?",
           "setting": "work"
         },
         {
-          "text": "A friend says an AI chatbot planned their whole trip and all they did was show up and follow orders, as the hands and feet of a program. What slang two-word name fits them?",
+          "text": "A friend let a chatbot plan their trip and just followed orders, acting as its hands and feet. What two-word slang fits them?",
           "setting": "life"
         }
       ],
@@ -39,11 +39,11 @@
         "A small team of experts that is paid to help the rest of the company."
       ],
       "word_distractors": [
-        "blanket approval",
-        "frontier",
-        "mold breaker",
-        "tacit knowledge",
-        "heuristic"
+        "hyperscaler",
+        "substrate",
+        "sandbox",
+        "institutional knowledge",
+        "verifiability"
       ],
       "tags": [
         "tech"

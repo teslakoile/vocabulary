@@ -16,14 +16,14 @@
       ],
       "definition": "A voluntary group of people doing the same work who meet to share what they learn.",
       "caution": "Membership is voluntary, so it cannot be held to a deadline or made to enforce standards. If you give it a budget and staff, call it a center of excellence instead.",
-      "example": "The prompt engineering group is not a governance body. It is a community of practice, and it works precisely because nobody has to come.",
+      "example": "The prompt engineering group is a community of practice, so anyone can drop in and share what they've tried.",
       "cues": [
         {
-          "text": "Engineers in four product teams keep solving the same problem separately, and you want to propose a standing forum with no mandate and optional attendance.",
+          "text": "Engineers in four product teams keep solving the same problem alone. You propose a regular forum with no mandate and optional attendance.",
           "setting": "work"
         },
         {
-          "text": "A director asks what to call the monthly session where people demo what they tried and what failed, and you want a name that promises sharing rather than authority.",
+          "text": "A director asks what to call a monthly group where peers demo what worked and what failed. It shares ideas and has no authority.",
           "setting": "work"
         },
         {
@@ -39,11 +39,11 @@
         "What someone can do but cannot fully explain, such as judgement, feel, or a sense of fit."
       ],
       "word_distractors": [
-        "gravitas",
-        "trivial",
+        "dogfooding",
+        "frontier",
         "sandbox",
-        "eschew",
-        "wordsmith"
+        "wordsmith",
+        "unequivocal"
       ],
       "tags": [
         "business"
@@ -65,18 +65,18 @@
       ],
       "definition": "A funded team that holds a scarce skill in one place and sets how it is done.",
       "caution": "Other teams may feel they now need its permission, which causes resentment. Use it only for a funded, staffed team, since senior people notice when an unfunded group uses the name.",
-      "example": "If we stand this up as a center of excellence, every model deployment routes through eight people, and those eight people are the constraint by March.",
+      "example": "We're funding a center of excellence with eight specialists who will set how every team deploys models.",
       "cues": [
         {
-          "text": "Four teams have each hired one data scientist and none of them can staff a whole project. You are proposing a single funded team that serves all four and owns the standards.",
+          "text": "Four teams have one data scientist each. You propose a single funded team that serves all four and owns the standards.",
           "setting": "work"
         },
         {
-          "text": "A sponsor wants one accountable home for model risk, with real headcount attached, and asks what to call it in the operating model.",
+          "text": "A sponsor wants one staffed, accountable team for model risk and asks what to call it in the operating model.",
           "setting": "work"
         },
         {
-          "text": "You are warning a steering group that routing every deployment through one specialist team will make that team the bottleneck by spring, and you want to name the pattern you are warning against.",
+          "text": "You warn that sending every deployment through one funded specialist team will make it a bottleneck. What is that kind of team called?",
           "setting": "work"
         }
       ],
@@ -84,15 +84,15 @@
         "A voluntary group of practitioners who meet to trade what they are learning.",
         "The most senior people in an organisation, spoken of as one group.",
         "A slice of the market defined by the industry it serves, such as banking or health.",
-        "One of the handful of cloud providers operating at planetary scale.",
+        "One of the few cloud providers that operate on a worldwide scale.",
         "The person who argues your case in the rooms you are not in, without being asked."
       ],
       "word_distractors": [
-        "elucidate",
+        "entrypoint",
         "in pockets",
-        "continuum",
-        "disparage",
-        "despondent"
+        "verifiability",
+        "broadly",
+        "bespoke"
       ],
       "tags": [
         "business"

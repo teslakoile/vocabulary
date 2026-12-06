@@ -16,38 +16,38 @@
       ],
       "definition": "A cycle where each step helps the next, so growth gets easier the longer it runs.",
       "caution": "Be ready to name each step of the loop, because someone will ask you to draw it. Some senior listeners hear it as consultant language.",
-      "example": "Every deployment hands us the failure cases the next model trains on. That's the flywheel, and honestly it's the only moat we have.",
+      "example": "Each deployment gives us failure cases that improve the next model, and that flywheel wins us more deployments.",
       "cues": [
         {
-          "text": "You are explaining to an investor why the product improves the more it is used, and you want a single term for that loop instead of three sentences of mechanism.",
+          "text": "An investor asks why the product gets better the more it is used. You want one term for that self-feeding loop.",
           "setting": "work"
         },
         {
-          "text": "A sponsor asks why usage sat flat for two quarters and then bent sharply upward, and you want the term for growth that starts slowly and then compounds.",
+          "text": "Usage was flat for two quarters, then climbed sharply. You want the term for a loop that starts slowly and keeps feeding its own growth.",
           "setting": "work"
         },
         {
-          "text": "In a strategy session someone claims the product has a moat. You want the word for the loop they would have to be able to draw for that claim to survive the next question.",
+          "text": "Someone claims the product has a moat. You ask them to draw the reinforcing loop behind it. What is the term for that loop?",
           "setting": "work"
         },
         {
-          "text": "A bakery near you got busy because the queue outside made passers-by curious, and the queue got longer, and you want a word for what happened to it.",
+          "text": "A bakery's queue drew curious passers-by, which made the queue longer and drew more. You want the term for that self-growing cycle.",
           "setting": "life"
         }
       ],
       "distractors": [
         "A rig that drives a system to see how it behaves under conditions you choose.",
-        "Progress won into territory that was previously closed to you.",
+        "Progress made into an area that you could not get into before.",
         "A people scattered from a homeland who keep a tie to it.",
         "A structure where everyone can be watched at any moment and nobody knows when they are.",
         "The unwritten history an organisation holds about why its own systems were built that way."
       ],
       "word_distractors": [
-        "heuristic",
-        "enmeshed",
-        "misfire policy",
-        "race condition",
-        "lay of the land"
+        "bolster",
+        "substantial",
+        "fan-out",
+        "hyperscaler",
+        "persistence"
       ],
       "tags": [
         "business"

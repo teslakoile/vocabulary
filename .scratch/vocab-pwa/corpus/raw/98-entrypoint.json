@@ -40,11 +40,11 @@
         "A set of rules about who is allowed to open a file."
       ],
       "word_distractors": [
-        "balustrade",
         "broadly",
-        "harness",
         "bolster",
-        "second order effects"
+        "second order effects",
+        "surreptitiously",
+        "primitive"
       ],
       "tags": [
         "tech"

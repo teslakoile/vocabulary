@@ -14,15 +14,15 @@
         "under strict control"
       ],
       "definition": "Present only in scattered, separate places rather than across the whole.",
-      "caution": "It is honest, but a sponsor who hears adoption is in pockets hears that it has not been adopted. Use it when asking to connect the groups, not when asking for more money.",
-      "example": "Adoption is real, but it's in pockets — three teams live in it and nobody else has logged in since March.",
+      "caution": "It is honest, but a sponsor may hear that nothing has been adopted. It helps when you ask to connect the groups and hurts when you ask for more money.",
+      "example": "Adoption is only in pockets, with three teams using it daily and nobody else logging in since March.",
       "cues": [
         {
-          "text": "A sponsor asks whether the new tool has landed across the business. It has landed in four teams and nowhere else, and you want to be honest without sounding defeated.",
+          "text": "A sponsor asks if the new tool is used across the business. Only four separate teams use it, and you want to say so honestly.",
           "setting": "work"
         },
         {
-          "text": "You are writing a status note about the new engineering practice: a few separate teams use it fully and the rest of the firm does not use it at all.",
+          "text": "In a status note, you say a few separate teams use the new practice fully and the rest of the firm does not use it.",
           "setting": "work"
         },
         {
@@ -40,9 +40,9 @@
       ],
       "distractors": [
         "Covering a wide range of cases rather than a narrow one, said of scope or coverage.",
-        "Tangled into something so completely that you can no longer act independently of it.",
-        "A range with no natural joints in it, where the cases shade into one another.",
-        "On the whole, allowing for exceptions nobody is going to list.",
+        "So closely tied to something that you can no longer act separately from it.",
+        "A range that changes gradually, with no clear points where one part ends.",
+        "True in general, although there are some exceptions.",
         "To make a bad situation worse than it already was."
       ],
       "word_distractors": [

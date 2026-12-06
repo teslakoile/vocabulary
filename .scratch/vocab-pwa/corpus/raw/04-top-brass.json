@@ -15,14 +15,14 @@
       ],
       "definition": "The most senior people in an organisation, as described by people who work under them.",
       "caution": "It is informal and shows you are not one of them. In formal writing say the executive committee, and do not use it when talking to senior people directly.",
-      "example": "The brass are in the building on Thursday, so keep the demo to ten minutes and skip the architecture slide.",
+      "example": "The top brass are in on Thursday, so keep the demo to ten minutes and skip the architecture slide.",
       "cues": [
         {
-          "text": "You are warning your team in a channel that the most senior leaders in the firm will be sitting in on Thursday's review, and you want the informal collective for them.",
+          "text": "You warn your team in chat that the firm's most senior leaders will attend Thursday's review. What informal phrase do you use for them?",
           "setting": "work"
         },
         {
-          "text": "Over coffee a peer asks who actually killed the project, and the answer is the most senior people in the firm, whom neither of you has ever met. You want the informal phrase for them.",
+          "text": "A peer asks who killed the project. It was the most senior people in the firm, whom neither of you has met. What's the informal phrase?",
           "setting": "work"
         },
         {
@@ -30,7 +30,7 @@
           "setting": "life"
         },
         {
-          "text": "Your uncle is telling army stories about the officers who came round for inspection, and you want the wry phrase for them.",
+          "text": "In his army stories, your uncle jokes about the most senior officers who came to inspect. What informal phrase fits them?",
           "setting": "life"
         }
       ],
@@ -44,9 +44,9 @@
       "word_distractors": [
         "evergreen",
         "failure mode",
-        "sandbox",
         "substantial",
-        "advocate"
+        "advocate",
+        "broad"
       ],
       "tags": [
         "business"

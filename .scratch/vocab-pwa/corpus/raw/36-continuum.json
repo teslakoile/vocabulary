@@ -15,7 +15,7 @@
       ],
       "definition": "A range that changes gradually, with no clear points where one part ends.",
       "caution": "Using it challenges the categories someone just proposed. When a decision needs a clear cut-off, say where you would set it, or you will seem to be avoiding the decision.",
-      "example": "Autonomy is not a switch, it is a continuum, and the real question is how far along it we are willing to be in the next release.",
+      "example": "Autonomy is a continuum, so we need to decide how far along it the next release goes.",
       "cues": [
         {
           "text": "A committee wants every agent sorted into autonomous or supervised, and each real system you have sits somewhere between the two.",
@@ -26,11 +26,11 @@
           "setting": "work"
         },
         {
-          "text": "A friend insists people are either morning people or night people, and you think the truth slides between the two rather than sitting in one box or the other.",
+          "text": "A friend says people are either morning or night types. You think it is one gradual range with no clear point where one becomes the other.",
           "setting": "life"
         },
         {
-          "text": "Someone asks whether you speak Spanish. You can order dinner and you lose a phone call, so both yes and no are wrong answers.",
+          "text": "Asked if you speak Spanish, you can order dinner but not manage a phone call. You want the noun for a gradual range from none to fluent.",
           "setting": "life"
         }
       ],
@@ -43,10 +43,10 @@
       ],
       "word_distractors": [
         "oriented",
+        "exacerbate",
         "cognizant",
         "daily driver",
-        "panopticon",
-        "advocate"
+        "meat proxy"
       ],
       "tags": [
         "general"

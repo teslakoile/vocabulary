@@ -1,0 +1,55 @@
+{
+  "id": "e_f23cb2e8-63b1-44b4-ac76-04e29f21b5b5",
+  "headword": "perusal",
+  "senses": [
+    {
+      "term": "perusal",
+      "accepted": [],
+      "gloss": "a careful read through",
+      "gloss_distractors": [
+        "a polite formal refusal",
+        "a written summary",
+        "a signed approval"
+      ],
+      "definition": "The act of reading something, usually with care.",
+      "caution": "It is formal, and some people use it to mean a quick skim. If the care matters, say careful reading.",
+      "example": "The draft contract is attached for your perusal before Friday.",
+      "cues": [
+        {
+          "text": "You email a draft and write 'attached for your ___'. What formal noun means a reading?",
+          "setting": "work"
+        },
+        {
+          "text": "A lawyer says the terms need more than a glance. What formal noun means reading them through with care?",
+          "setting": "work"
+        },
+        {
+          "text": "A neighbour hands you a thick residents' report. What formal noun names going through it page by page?",
+          "setting": "life"
+        },
+        {
+          "text": "Your friend studies the whole wine list before ordering. What formal noun names that reading?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "The act of rewording a draft so that it reads better without changing anything it actually says.",
+        "A formal request sent to a senior person that asks them to look at an earlier decision again.",
+        "A short list of known errors.",
+        "The act of signing a contract.",
+        "A search for a missing file."
+      ],
+      "word_distractors": [
+        "hyperscaler",
+        "semantic layer",
+        "serialize",
+        "making strides",
+        "vertical"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

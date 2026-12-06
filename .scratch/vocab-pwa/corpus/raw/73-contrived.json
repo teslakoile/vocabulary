@@ -15,10 +15,10 @@
       ],
       "definition": "Obviously arranged to give a particular impression, and unconvincing because of it.",
       "caution": "It judges motive, so calling a colleague's demo contrived accuses them of faking the evidence. If you only mean the example is too neat to prove much, say unrepresentative.",
-      "example": "That benchmark is contrived — the questions were written after we knew what the model was good at.",
+      "example": "That benchmark is contrived because the questions were written after we knew what the model was good at.",
       "cues": [
         {
-          "text": "A vendor demo ran perfectly on inputs that were plainly chosen to make it run perfectly, and you are telling your own team why you are unconvinced.",
+          "text": "A vendor demo ran perfectly on inputs obviously set up to make it look good. You tell your team why it was unconvincing.",
           "setting": "work"
         },
         {
@@ -26,11 +26,11 @@
           "setting": "work"
         },
         {
-          "text": "A business case rests on a scenario nobody believes will happen, assembled so the numbers land where they needed to.",
+          "text": "A business case rests on an unbelievable scenario, built so the numbers come out the way someone wanted.",
           "setting": "work"
         },
         {
-          "text": "A film's ending only works because every character suddenly behaves unlike themselves, and you are explaining to a friend why it fell flat.",
+          "text": "A film's ending only works because every character suddenly acts out of character. You tell a friend why it was unconvincing.",
           "setting": "life"
         },
         {
@@ -43,14 +43,14 @@
         "Handling something delicate so smoothly that the difficulty never shows to anyone else.",
         "Advancing in stages, with each stage reaching further than the one before it.",
         "Using far more words than the point actually needs.",
-        "Alert and responsive to signals, picking them up early and adjusting."
+        "Quick to notice small signals from others and to change how you act."
       ],
       "word_distractors": [
-        "reaper",
-        "verifiable rewards",
-        "idempotent",
-        "substantial",
-        "first principles"
+        "bolster",
+        "race condition",
+        "mold breaker",
+        "advocate for",
+        "lean on"
       ],
       "tags": [
         "general"

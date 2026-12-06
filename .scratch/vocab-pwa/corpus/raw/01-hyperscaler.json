@@ -13,14 +13,14 @@
       ],
       "definition": "One of the few companies that run cloud computing and storage on a huge scale.",
       "caution": "Use it only for the few giant cloud companies, never for your own platform or a growing vendor. With people who do not know the term, say what it means for them, such as cost.",
-      "example": "We are not going to beat a hyperscaler on inference cost, so the case has to rest on the data staying ours.",
+      "example": "We can't beat a hyperscaler on price, so let's sell the fact that the data stays with us.",
       "cues": [
         {
-          "text": "A steering committee asks why the firm cannot simply build the same capacity in-house, and you need the collective noun for the three vendors that already have it.",
+          "text": "A committee asks why you can't build that computing capacity in-house. What do you call each of the three cloud giants that already have it?",
           "setting": "work"
         },
         {
-          "text": "An MD wants to know why frontier model training happens at only a few companies in the world, and the answer is who owns the hardware.",
+          "text": "An MD asks why so few companies can train the largest AI models. What do you call the giant cloud firms that own the hardware?",
           "setting": "work"
         },
         {
@@ -42,9 +42,9 @@
       "word_distractors": [
         "oriented",
         "verbose",
-        "gravitas",
-        "bolster",
-        "despondent"
+        "despondent",
+        "advocate for",
+        "enmeshed"
       ],
       "tags": [
         "tech"

@@ -34,7 +34,7 @@
           "setting": "work"
         },
         {
-          "text": "The supplier has not confirmed their dates, so the second half of the plan cannot be fixed yet, and you need a way to say so that does not sound unprepared.",
+          "text": "The supplier hasn't confirmed dates, so you'll decide the second half of the plan as things happen. You want a phrase for that.",
           "setting": "work"
         }
       ],
@@ -42,15 +42,15 @@
         "To put right something that has gone wrong.",
         "To avoid something on purpose, having had the option to take it.",
         "A rule of thumb that gets you a good enough answer quickly, because it usually works.",
-        "The preparation you do in advance of a moment where any gap would cost you.",
+        "The preparation you do ahead of time so that nothing is missing on the day.",
         "Temporary structure that holds the work up until the real thing can stand on its own."
       ],
       "word_distractors": [
-        "sponsorship",
-        "first order effects",
-        "verifiability",
-        "top brass",
-        "wordsmith"
+        "trivial",
+        "inroads",
+        "build that muscle",
+        "by and large",
+        "tectonic shift"
       ],
       "tags": [
         "general"

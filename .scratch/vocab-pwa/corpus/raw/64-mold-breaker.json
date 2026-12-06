@@ -16,14 +16,14 @@
       ],
       "definition": "Someone or something that does not fit the usual pattern and changes what people expect.",
       "caution": "Some rooms hear it as praise, others as a warning that the idea is unproven. Do not use it about yourself.",
-      "example": "She's a mold breaker for that seat, and that's exactly the argument for hiring her.",
+      "example": "She's a real mold breaker, with a background nobody else in that role has had.",
       "cues": [
         {
-          "text": "You are backing a candidate whose CV looks nothing like anyone else's who has held the role, and you want the mismatch to sound like the reason to hire her.",
+          "text": "Your favoured candidate's CV is nothing like any past holder of the role. You want a phrase that makes that a reason to hire her.",
           "setting": "work"
         },
         {
-          "text": "A steering committee asks why one team keeps proposing things nobody else in the firm would have thought of. You want a compact phrase for what that team is.",
+          "text": "One team keeps proposing things nobody else in the firm would think of. You want a two-word label for a team that doesn't fit the pattern.",
           "setting": "work"
         },
         {
@@ -31,7 +31,7 @@
           "setting": "work"
         },
         {
-          "text": "A friend's daughter skipped university to start a business, and you want a phrase for how far outside the family pattern that is.",
+          "text": "A friend's daughter skipped university to start a business. You admire it and want a two-word label for someone so unlike her family.",
           "setting": "life"
         },
         {
@@ -40,7 +40,7 @@
         }
       ],
       "distractors": [
-        "A senior person who puts their own standing behind a piece of work and spends it to help.",
+        "A senior person who uses their own reputation to help a person or a project succeed.",
         "A voluntary group of people doing the same kind of work who meet to trade what they learn.",
         "The accumulated history an organisation holds about why its systems were built that way.",
         "The most senior people in an organisation, spoken of as one group.",

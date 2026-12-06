@@ -19,15 +19,15 @@
       "example": "Right now the session only lives in memory. If the pod restarts we lose the whole conversation, so we need to persist it.",
       "cues": [
         {
-          "text": "A prototype loses everything the user typed the moment the browser is refreshed, and you are writing the ticket for what has to change.",
+          "text": "A prototype loses user input on every refresh. Your ticket needs the engineering verb for storing that data so it lasts.",
           "setting": "work"
         },
         {
-          "text": "In a design review someone is holding session state in memory on a single node, and you want the verb for what they should do with that state so it survives a restart.",
+          "text": "A design keeps session state in memory on one node. You want the verb for what to do with that state so it survives a restart.",
           "setting": "work"
         },
         {
-          "text": "An architect asks where the agent's conversation history lives after a pod restarts, and you want the verb for putting it somewhere that survives one.",
+          "text": "An agent's chat history vanishes when a pod restarts. You want the technical verb for putting it somewhere that survives.",
           "setting": "work"
         }
       ],
@@ -40,10 +40,10 @@
       ],
       "word_distractors": [
         "enmeshed",
+        "a few steps removed",
         "run it by you",
         "broadly",
-        "inroads",
-        "scaffolding"
+        "inroads"
       ],
       "tags": [
         "tech"
@@ -88,10 +88,10 @@
       ],
       "word_distractors": [
         "blanket approval",
-        "failure mode",
-        "asymmetric",
         "enmeshed",
-        "surreptitiously"
+        "surreptitiously",
+        "elucidate",
+        "a few steps removed"
       ],
       "tags": [
         "tech"

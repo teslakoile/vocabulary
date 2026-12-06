@@ -183,6 +183,13 @@ const BLOCKED = [
   ['race condition', 'dual-write problem'],
   ['race condition', 'failure mode'],
   ['oriented', 'attuned'],
+  ['pattern-matching', 'heuristic'],
+  ['pattern-matching', 'pattern-matching (software)'],
+  ['perusal', 'sleuthing'],
+  ['ersatz', 'contrived'],
+  ['capricious', 'knee-jerk reaction'],
+  ['a few steps removed', 'obscure (adjective)'],
+  ['hallmark', 'north star'],
 ];
 
 const blocked = new Set();

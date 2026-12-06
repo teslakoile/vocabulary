@@ -18,22 +18,22 @@
       ],
       "definition": "Running for many steps before anyone can tell whether it worked.",
       "caution": "Use it for tasks with many steps and slow feedback. For a project that is only slow, say slow, since investors may hear it as a holding period.",
-      "example": "Single-shot extraction is basically solved. The long-horizon work - chase the filing, reconcile it, come back with a memo - is where it still falls over.",
+      "example": "The agent handles single questions well but still fails on long-horizon work like reconciling a whole filing.",
       "cues": [
         {
-          "text": "You are explaining to a director why an agent that answers questions well still cannot be trusted with a whole reconciliation end to end, and you need the term for the second kind of work.",
+          "text": "An agent answers questions well but fails at a whole reconciliation, where results show only many steps later. Name that kind of work.",
           "setting": "work"
         },
         {
-          "text": "In an evaluation design meeting you need a name for the category of test where the system only discovers at the very end whether it got there.",
+          "text": "You need an adjective for tests where an agent runs many steps and only learns at the very end whether it worked.",
           "setting": "work"
         },
         {
-          "text": "A supplier demos an agent completing a task in three steps and claims it generalises. You want the term for the class of work their demo never touched.",
+          "text": "A supplier says a three-step demo proves its agent. Name the AI term for work that runs dozens of steps before you know it worked.",
           "setting": "work"
         },
         {
-          "text": "A sponsor asks why one task of forty steps is harder for a system than forty tasks of one step, and you want the standard term for the first kind.",
+          "text": "A sponsor asks why one job of forty steps is harder than forty one-step jobs. You want the AI term for the first kind.",
           "setting": "work"
         }
       ],

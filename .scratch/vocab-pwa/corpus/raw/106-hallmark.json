@@ -1,0 +1,57 @@
+{
+  "id": "e_88c5884b-a913-4326-8b96-701842b0c7a2",
+  "headword": "hallmark",
+  "senses": [
+    {
+      "term": "hallmark",
+      "accepted": [
+        "hallmarks"
+      ],
+      "gloss": "a typical defining trait",
+      "gloss_distractors": [
+        "a rare lucky accident",
+        "a formal written complaint",
+        "a final warning"
+      ],
+      "definition": "A feature that is typical of someone or something and helps you recognise it.",
+      "caution": "It works for good and bad traits, so make clear which you mean. A single event does not count.",
+      "example": "Clear handover notes are a hallmark of her work.",
+      "cues": [
+        {
+          "text": "Every release from one team ships with tests and a rollback plan. What word, also used for the stamp on silver, names that trait?",
+          "setting": "work"
+        },
+        {
+          "text": "Missing dates and rounded totals are typical signs of a rushed report. What word, also used for the stamp on silver, fits?",
+          "setting": "work"
+        },
+        {
+          "text": "In a pitch, you say fast support is the trait your firm is known by. What word also names the stamp on silver?",
+          "setting": "work"
+        },
+        {
+          "text": "You can always tell a friend's cooking by the heavy garlic. What word, also used for the stamp on silver, names that sign?",
+          "setting": "life"
+        }
+      ],
+      "distractors": [
+        "A public award given once a year to the person who has done the most for a particular field.",
+        "A written promise that a product will be repaired or replaced if it breaks within a year.",
+        "A weakness that is easy to miss.",
+        "The first draft of a design.",
+        "A goal set for a team."
+      ],
+      "word_distractors": [
+        "inroads",
+        "bespoke",
+        "incremental",
+        "first principles",
+        "advocate"
+      ],
+      "tags": [
+        "general"
+      ],
+      "prompt_version": 4
+    }
+  ]
+}

@@ -18,22 +18,22 @@
       ],
       "definition": "The current edge of what AI systems can do, and the labs and models working there.",
       "caution": "Keep it for the most capable labs and models. Experts will correct you if you use it for your own work, and the claim goes out of date quickly.",
-      "example": "We aren't building at the frontier. We're building on top of it, and that's a completely different risk profile.",
+      "example": "Only a few labs work at the frontier, and we build our product on top of their models.",
       "cues": [
         {
-          "text": "An MD asks whether the supplier's system is genuinely in the top tier of what exists or just the most recently announced, and you need the word for that tier.",
+          "text": "An MD asks if a supplier's AI is truly among the most advanced or just new. You need the word for that top tier.",
           "setting": "work"
         },
         {
-          "text": "You are drafting a risk note about depending on the very small number of organisations whose systems define what is currently possible, and you want the one-word label the industry uses for them.",
+          "text": "Your risk note covers relying on the few firms whose AI sets the limit of what is possible. What one-word label does the industry give them?",
           "setting": "work"
         },
         {
-          "text": "You are arguing that a capability which only exists in research today will be ordinary in eighteen months, and you need a term for where it sits right now.",
+          "text": "Only the most advanced AI can do something today. You need the term for where that ability sits before it becomes ordinary.",
           "setting": "work"
         },
         {
-          "text": "A friend outside the industry asks who is actually ahead in AI. You want the term for the handful of outfits at the edge of what is possible, rather than reciting company names.",
+          "text": "A friend asks who is really ahead in AI. Instead of listing companies, you use the term for the few firms pushing the limit.",
           "setting": "life"
         }
       ],
@@ -47,7 +47,7 @@
       "word_distractors": [
         "lend itself",
         "knee-jerk reaction",
-        "persistence",
+        "rectify",
         "idempotent",
         "frontrunner"
       ],
@@ -73,15 +73,15 @@
       "example": "Her lab works at the frontier of cancer research, where almost nothing has been tested in people yet.",
       "cues": [
         {
-          "text": "A grant reviewer asks why your project deserves funding, and you say it pushes at the outer limit of what the field has done so far. What noun, also used for the far edge of settled land, names that place?",
+          "text": "Your grant bid says the work pushes past the limit of what the field has done. What noun for that limit also means the border of wild land?",
           "setting": "work"
         },
         {
-          "text": "Your director says the interesting work in this field happens right where current knowledge runs out. What noun, also used for a border region, names that place?",
+          "text": "Your director says the best work happens where current knowledge runs out. What noun, also used for a border region, names that place?",
           "setting": "work"
         },
         {
-          "text": "Deep-sea divers are said to be exploring the place where human knowledge stops. What noun, also used for the far edge of a country, names it?",
+          "text": "Deep-sea divers explore where human knowledge stops. What noun, also used for the far border of a country, names that place?",
           "setting": "life"
         }
       ],
@@ -95,9 +95,9 @@
       "word_distractors": [
         "unequivocal",
         "executive presence",
-        "reaper",
+        "despondent",
         "sycophantic",
-        "lean on"
+        "heuristic"
       ],
       "tags": [
         "general"

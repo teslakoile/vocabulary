@@ -28,7 +28,7 @@
           "setting": "life"
         },
         {
-          "text": "A friend asks whether you liked a novel. You did, with reservations you are not going to list over dinner.",
+          "text": "A friend asks how the new neighbours are. With a few small exceptions, they are fine. What three-word phrase opens your answer?",
           "setting": "life"
         },
         {
@@ -44,11 +44,11 @@
         "So little known, or so unclear, that most people would not be able to follow it."
       ],
       "word_distractors": [
-        "scaffolding",
-        "watch outs",
-        "meat proxy",
-        "myopic",
-        "verbose"
+        "community of practice",
+        "harness",
+        "modality",
+        "sponsorship",
+        "frontier"
       ],
       "tags": [
         "general"
