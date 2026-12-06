@@ -92,6 +92,8 @@ To run the Vite dev server on its own without the Worker, use `npm run dev`. API
 The app is where content lives. The repo keeps a snapshot of it.
 
 1. On your phone, tap `+` and type the word. It saves as `bare` and stays out of practice. A line on the review screen counts the words waiting.
+
+   As you type, the screen lists words already in the bank. The same word cannot be saved twice, whatever its case, accents, punctuation, hyphens or simple plural, and a match on a sense's term or a respelling of it counts. Near matches, such as a typo, a shared root, or another accepted form, are listed but can still be saved. `shared/dedup.ts` holds the rules, and `POST /api/entries` applies them too, answering `409` with the existing entry. `npm test` checks them and needs Node.js 22.18 or later.
 2. If a practised word reads wrong, tap **Flag** on its answer side and say why. It stays in practice and joins the backlog.
 3. When you want, run `/refine` in Claude Code in this repo. The skill in `.claude/skills/refine/` pulls the live corpus, writes content for captured words, fixes flagged ones, validates everything, and publishes.
 
@@ -213,7 +215,8 @@ The effective ceiling is about 30 guesses per minute.
 | --- | --- |
 | `src/` | The React app: review, browse, capture, and the secret gate |
 | `worker/` | The Worker: API routes, cron handler, and VAPID signing |
-| `shared/` | Types and the single FSRS configuration, imported by both sides |
+| `shared/` | Types, duplicate matching, and the single FSRS configuration, imported by both sides |
+| `test/` | Tests that run on plain Node |
 | `db/` | Seven SQL migrations |
 | `scripts/` | Corpus validation, distractor merging, and seed generation |
 | `public/` | Service worker, manifest, and icons |

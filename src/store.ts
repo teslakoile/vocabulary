@@ -10,6 +10,7 @@
  * so flushing is opportunistic: on app open, after each answer, and on regaining
  * connectivity.
  */
+import type { ExistingEntry } from '../shared/dedup';
 import type { Card, Entry, PullResponse, ReviewEvent } from '../shared/types';
 
 const DB_NAME = 'vocabulary';
@@ -183,8 +184,24 @@ export async function saveEntry(entry: Entry): Promise<void> {
   await api(`/api/entries/${entry.id}`, { method: 'PATCH', body: JSON.stringify(entry) });
 }
 
-export async function captureEntry(headword: string, captureNote?: string): Promise<void> {
-  await api('/api/entries', { method: 'POST', body: JSON.stringify({ headword, capture_note: captureNote }) });
+/** What capture did: added the word, or found the bank already had it. */
+export interface Captured {
+  added: boolean;
+  entry: ExistingEntry;
+}
+
+export async function captureEntry(headword: string, captureNote?: string): Promise<Captured> {
+  const response = await api('/api/entries', {
+    method: 'POST',
+    body: JSON.stringify({ headword, capture_note: captureNote }),
+  });
+  if (response.status === 409) {
+    const { entry } = (await response.json()) as { entry: ExistingEntry };
+    return { added: false, entry };
+  }
+  if (!response.ok) throw new Error(`capture failed: ${response.status}`);
+  const { id } = (await response.json()) as { id: string };
+  return { added: true, entry: { id, headword, status: 'bare', archived_at: null, senses: [] } };
 }
 
 /** Put a word in the refine backlog, with a note saying what looks wrong. */
@@ -198,5 +215,6 @@ export const backlogOf = (entries: Entry[]): Entry[] =>
   entries.filter((e) => e.archived_at === null && (e.status !== 'ready' || e.flagged_at !== null));
 
 export async function archiveEntry(id: string, archived: boolean): Promise<void> {
-  await api(`/api/entries/${id}/archive`, { method: archived ? 'POST' : 'DELETE' });
+  const response = await api(`/api/entries/${id}/archive`, { method: archived ? 'POST' : 'DELETE' });
+  if (!response.ok) throw new Error(`archive failed: ${response.status}`);
 }
